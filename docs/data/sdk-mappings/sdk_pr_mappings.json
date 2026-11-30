@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T10:11:58.354702Z",
+  "last_updated": "2026-11-30T11:30:42.385576Z",
   "runtime_sdk_versions": {
     "v1.4.0": {
       "sdk_version": "stable2409-4",
@@ -222,6 +222,12 @@
       "release_date": "2026-11-11T16:42:13Z",
       "total_prs": 297,
       "new_prs": 297
+    },
+    "v2.7.0": {
+      "sdk_version": "stable2611",
+      "release_date": "2026-11-26T10:17:08Z",
+      "total_prs": 2,
+      "new_prs": 2
     }
   },
   "pr_details": {
@@ -86971,6 +86977,28 @@
         "sdk_branch": "stable2609",
         "source_branch": "stable2609",
         "from_master": true
+      }
+    ],
+    "13974": [
+      {
+        "runtime_version": "2.7.0",
+        "sdk_version": "stable2611",
+        "sdk_branch": "stable2611",
+        "source_branch": "stable2611",
+        "is_backport": true,
+        "original_pr": 13963,
+        "is_direct": true
+      }
+    ],
+    "13978": [
+      {
+        "runtime_version": "2.7.0",
+        "sdk_version": "stable2611",
+        "sdk_branch": "stable2611",
+        "source_branch": "stable2611",
+        "is_backport": true,
+        "original_pr": 13947,
+        "is_direct": true
       }
     ]
   },
