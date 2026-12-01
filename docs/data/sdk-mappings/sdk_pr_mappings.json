@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T11:30:42.385576Z",
+  "last_updated": "2026-12-01T19:06:43.414504Z",
   "runtime_sdk_versions": {
     "v1.4.0": {
       "sdk_version": "stable2409-4",
@@ -49988,6 +49988,37 @@
       "is_direct": false,
       "from_master": true
     },
+    "13848": {
+      "number": "13848",
+      "title": "fix(grandpa): prevent finality sync stalls on restart when headers are synced past best",
+      "author": "blakebyrnes",
+      "merged_at": "2026-11-30T16:42:01Z",
+      "labels": [
+        "T0-node",
+        "A4-backport-stable2603",
+        "A4-backport-stable2606",
+        "A4-backport-stable2609",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13848",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14058": {
+      "number": "14058",
+      "title": "[stable2609 Backport #13848] fix(grandpa): prevent finality sync stalls on restart when headers are synced past best",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-01T12:41:19Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14058",
+      "branch": "stable2609",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 13848
+    },
     "13947": {
       "number": "13947",
       "title": "pallet-revive: align eth tx decoding and reuse decoded call in dry runs",
@@ -54021,6 +54052,34 @@
       "is_direct": false,
       "from_master": true
     },
+    "13992": {
+      "number": "13992",
+      "title": "pallet-revive: count instantiation cost in the storage size integrity check",
+      "author": "athei",
+      "merged_at": "2026-11-30T20:31:58Z",
+      "labels": [
+        "T7-smart_contracts",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13992",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14061": {
+      "number": "14061",
+      "title": "[stable2611 Backport #13992] pallet-revive: count instantiation cost in the storage size integrity check",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-01T03:05:25Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14061",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 13992
+    },
     "14029": {
       "number": "14029",
       "title": "pallet-recovery: fix try_state check 5b for zero security deposit",
@@ -54086,6 +54145,16 @@
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14011",
       "branch": "stable2611",
+      "is_direct": true
+    },
+    "14055": {
+      "number": "14055",
+      "title": "[stable4455] Prepare the crates release stable4455",
+      "author": "ptech-polkadotsdk-release-writer[bot]",
+      "merged_at": "2026-11-30T15:43:03Z",
+      "labels": [],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14055",
+      "branch": "stable4455",
       "is_direct": true
     },
     "12021": {
@@ -87906,6 +87975,7 @@
     "12377": 12282,
     "12360": 12357,
     "12337": 12314,
+    "14058": 13848,
     "13977": 13947,
     "13973": 13963,
     "13961": 13909,
@@ -87975,6 +88045,7 @@
     "13093": 12877,
     "13083": 13037,
     "13055": 13045,
+    "14061": 13992,
     "14029": 14024,
     "13978": 13947,
     "13974": 13963,
@@ -90194,6 +90265,9 @@
     "12314": [
       12337
     ],
+    "13848": [
+      14058
+    ],
     "13947": [
       13977,
       13978
@@ -90272,6 +90346,9 @@
     ],
     "12877": [
       13093
+    ],
+    "13992": [
+      14061
     ],
     "14024": [
       14029
