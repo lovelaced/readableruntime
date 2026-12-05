@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:10:18.489249Z",
+  "generated_at": "2026-12-05T10:35:05.016434Z",
   "methodology": "branch-aware-comprehensive",
   "runtime_mappings": {
     "v1.4.0": {
@@ -493,7 +493,7 @@
         "polkadot-primitives": "25.0.0",
         "sp-runtime": "48.0.0"
       },
-      "branch_pr_count": 416,
+      "branch_pr_count": 417,
       "included_branches": [
         "stable2606"
       ],
@@ -508,7 +508,7 @@
         "polkadot-primitives": "25.0.0",
         "sp-runtime": "48.0.0"
       },
-      "branch_pr_count": 416,
+      "branch_pr_count": 417,
       "included_branches": [
         "stable2606"
       ],
@@ -523,7 +523,7 @@
         "polkadot-primitives": "25.0.0",
         "sp-runtime": "48.0.0"
       },
-      "branch_pr_count": 416,
+      "branch_pr_count": 417,
       "included_branches": [
         "stable2606"
       ],
@@ -538,7 +538,7 @@
         "polkadot-primitives": "25.0.0",
         "sp-runtime": "48.0.0"
       },
-      "branch_pr_count": 416,
+      "branch_pr_count": 417,
       "included_branches": [
         "stable2606"
       ],
@@ -553,7 +553,7 @@
         "polkadot-primitives": "25.0.0",
         "sp-runtime": "48.0.0"
       },
-      "branch_pr_count": 416,
+      "branch_pr_count": 417,
       "included_branches": [
         "stable2606"
       ],
@@ -568,7 +568,7 @@
         "polkadot-primitives": "26.0.0",
         "sp-runtime": "49.0.0"
       },
-      "branch_pr_count": 314,
+      "branch_pr_count": 315,
       "included_branches": [
         "stable2609"
       ],
@@ -583,7 +583,7 @@
         "polkadot-primitives": "27.0.0",
         "sp-runtime": "50.0.0"
       },
-      "branch_pr_count": 6,
+      "branch_pr_count": 7,
       "included_branches": [
         "stable2611"
       ],
@@ -2965,7 +2965,7 @@
         "stable2611-rc1"
       ],
       "created_date": "2026-11-23T17:16:31Z",
-      "pr_count": 6
+      "pr_count": 7
     },
     "stable2609": {
       "tags": [
@@ -2981,7 +2981,7 @@
         "stable2609-1-rc1"
       ],
       "created_date": "2026-08-30T04:45:44Z",
-      "pr_count": 314
+      "pr_count": 315
     },
     "stable2606": {
       "tags": [
@@ -3002,7 +3002,7 @@
         "stable2606-1-rc1"
       ],
       "created_date": "2026-06-02T07:18:53Z",
-      "pr_count": 416
+      "pr_count": 417
     },
     "stable2603": {
       "tags": [
@@ -3289,7 +3289,7 @@
   "statistics": {
     "total_sdk_tags": 235,
     "total_branches": 20,
-    "total_prs_tracked": 4089,
+    "total_prs_tracked": 4093,
     "runtime_releases_mapped": 38
   }
 }

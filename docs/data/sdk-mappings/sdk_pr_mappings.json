@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T03:10:18.491980Z",
+  "last_updated": "2026-12-05T10:35:05.019663Z",
   "runtime_sdk_versions": {
     "v1.4.0": {
       "sdk_version": "stable2409-4",
@@ -44177,6 +44177,38 @@
       "is_direct": false,
       "from_master": true
     },
+    "14097": {
+      "number": "14097",
+      "title": "Fix XCM refund formula, make it explicit and easier to read",
+      "author": "franciscoaguirre",
+      "merged_at": "2026-12-04T20:50:00Z",
+      "labels": [
+        "T6-XCM",
+        "A4-backport-stable2512",
+        "A4-backport-stable2603",
+        "A4-backport-stable2606",
+        "A4-backport-stable2609",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14097",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14123": {
+      "number": "14123",
+      "title": "[stable2606 Backport #14097] Fix XCM refund formula, make it explicit and easier to read",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-04T21:50:21Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14123",
+      "branch": "stable2606",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14097
+    },
     "13963": {
       "number": "13963",
       "title": "Upgrade `polkadot-ckb-merkle-mountain-range` to 0.8.4",
@@ -49988,6 +50020,20 @@
       "is_direct": false,
       "from_master": true
     },
+    "14124": {
+      "number": "14124",
+      "title": "[stable2609 Backport #14097] Fix XCM refund formula, make it explicit and easier to read",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-04T22:05:48Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14124",
+      "branch": "stable2609",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14097
+    },
     "13848": {
       "number": "13848",
       "title": "fix(grandpa): prevent finality sync stalls on restart when headers are synced past best",
@@ -54051,6 +54097,20 @@
       "branch": "stable2609",
       "is_direct": false,
       "from_master": true
+    },
+    "14125": {
+      "number": "14125",
+      "title": "[stable2611 Backport #14097] Fix XCM refund formula, make it explicit and easier to read",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-04T22:05:38Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14125",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14097
     },
     "13992": {
       "number": "13992",
@@ -87892,6 +87952,7 @@
     "11074": 11069,
     "11067": 10917,
     "11058": 11055,
+    "14123": 14097,
     "13972": 13963,
     "13960": 13909,
     "13957": 13816,
@@ -87975,6 +88036,7 @@
     "12377": 12282,
     "12360": 12357,
     "12337": 12314,
+    "14124": 14097,
     "14058": 13848,
     "13977": 13947,
     "13973": 13963,
@@ -88045,6 +88107,7 @@
     "13093": 12877,
     "13083": 13037,
     "13055": 13045,
+    "14125": 14097,
     "14061": 13992,
     "14029": 14024,
     "13978": 13947,
@@ -90020,6 +90083,11 @@
     ],
     "10917": [
       11067
+    ],
+    "14097": [
+      14123,
+      14124,
+      14125
     ],
     "13963": [
       13972,
