@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T10:15:43.724691Z",
+  "last_updated": "2026-12-07T11:29:34.204196Z",
   "runtime_sdk_versions": {
     "v1.4.0": {
       "sdk_version": "stable2409-4",
@@ -228,6 +228,12 @@
       "release_date": "2026-11-26T10:17:08Z",
       "total_prs": 2,
       "new_prs": 2
+    },
+    "v2.7.1": {
+      "sdk_version": "stable2611",
+      "release_date": "2026-11-26T10:17:08Z",
+      "total_prs": 0,
+      "new_prs": 0
     }
   },
   "pr_details": {
@@ -44177,6 +44183,37 @@
       "is_direct": false,
       "from_master": true
     },
+    "14114": {
+      "number": "14114",
+      "title": "Handle `AbridgedInboundMessagesCollection` corner case",
+      "author": "serban300",
+      "merged_at": "2026-12-06T20:51:44Z",
+      "labels": [
+        "T9-cumulus",
+        "A4-backport-stable2606",
+        "A4-backport-stable2609",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14114",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14134": {
+      "number": "14134",
+      "title": "[stable2606 Backport #14114] Handle `AbridgedInboundMessagesCollection` corner case",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-07T08:34:46Z",
+      "labels": [
+        "A3-backport",
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14134",
+      "branch": "stable2606",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14114
+    },
     "14097": {
       "number": "14097",
       "title": "Fix XCM refund formula, make it explicit and easier to read",
@@ -50020,6 +50057,21 @@
       "is_direct": false,
       "from_master": true
     },
+    "14135": {
+      "number": "14135",
+      "title": "[stable2609 Backport #14114] Handle `AbridgedInboundMessagesCollection` corner case",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-07T08:19:55Z",
+      "labels": [
+        "A3-backport",
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14135",
+      "branch": "stable2609",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14114
+    },
     "14124": {
       "number": "14124",
       "title": "[stable2609 Backport #14097] Fix XCM refund formula, make it explicit and easier to read",
@@ -54097,6 +54149,21 @@
       "branch": "stable2609",
       "is_direct": false,
       "from_master": true
+    },
+    "14136": {
+      "number": "14136",
+      "title": "[stable2611 Backport #14114] Handle `AbridgedInboundMessagesCollection` corner case",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-07T08:19:46Z",
+      "labels": [
+        "A3-backport",
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14136",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14114
     },
     "14125": {
       "number": "14125",
@@ -87952,6 +88019,7 @@
     "11074": 11069,
     "11067": 10917,
     "11058": 11055,
+    "14134": 14114,
     "14123": 14097,
     "13972": 13963,
     "13960": 13909,
@@ -88036,6 +88104,7 @@
     "12377": 12282,
     "12360": 12357,
     "12337": 12314,
+    "14135": 14114,
     "14124": 14097,
     "14058": 13848,
     "13977": 13947,
@@ -88107,6 +88176,7 @@
     "13093": 12877,
     "13083": 13037,
     "13055": 13045,
+    "14136": 14114,
     "14125": 14097,
     "14061": 13992,
     "14029": 14024,
@@ -90083,6 +90153,11 @@
     ],
     "10917": [
       11067
+    ],
+    "14114": [
+      14134,
+      14135,
+      14136
     ],
     "14097": [
       14123,
