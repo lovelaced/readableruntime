@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T11:29:34.204196Z",
+  "last_updated": "2026-12-08T13:13:24.937276Z",
   "runtime_sdk_versions": {
     "v1.4.0": {
       "sdk_version": "stable2409-4",
@@ -44183,6 +44183,38 @@
       "is_direct": false,
       "from_master": true
     },
+    "13964": {
+      "number": "13964",
+      "title": "xcm: fee traders handle a zero fee or refund",
+      "author": "daiagi",
+      "merged_at": "2026-12-07T11:10:51Z",
+      "labels": [
+        "T6-XCM",
+        "T9-cumulus",
+        "A4-backport-stable2603",
+        "A4-backport-stable2606",
+        "A4-backport-stable2609",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13964",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14145": {
+      "number": "14145",
+      "title": "[stable2606 Backport #13964] xcm: fee traders handle a zero fee or refund",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-07T12:16:11Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14145",
+      "branch": "stable2606",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 13964
+    },
     "14114": {
       "number": "14114",
       "title": "Handle `AbridgedInboundMessagesCollection` corner case",
@@ -50057,6 +50089,20 @@
       "is_direct": false,
       "from_master": true
     },
+    "14146": {
+      "number": "14146",
+      "title": "[stable2609 Backport #13964] xcm: fee traders handle a zero fee or refund",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-07T12:21:03Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14146",
+      "branch": "stable2609",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 13964
+    },
     "14135": {
       "number": "14135",
       "title": "[stable2609 Backport #14114] Handle `AbridgedInboundMessagesCollection` corner case",
@@ -54149,6 +54195,20 @@
       "branch": "stable2609",
       "is_direct": false,
       "from_master": true
+    },
+    "14147": {
+      "number": "14147",
+      "title": "[stable2611 Backport #13964] xcm: fee traders handle a zero fee or refund",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-07T12:27:25Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14147",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 13964
     },
     "14136": {
       "number": "14136",
@@ -88019,6 +88079,7 @@
     "11074": 11069,
     "11067": 10917,
     "11058": 11055,
+    "14145": 13964,
     "14134": 14114,
     "14123": 14097,
     "13972": 13963,
@@ -88104,6 +88165,7 @@
     "12377": 12282,
     "12360": 12357,
     "12337": 12314,
+    "14146": 13964,
     "14135": 14114,
     "14124": 14097,
     "14058": 13848,
@@ -88176,6 +88238,7 @@
     "13093": 12877,
     "13083": 13037,
     "13055": 13045,
+    "14147": 13964,
     "14136": 14114,
     "14125": 14097,
     "14061": 13992,
@@ -90153,6 +90216,11 @@
     ],
     "10917": [
       11067
+    ],
+    "13964": [
+      14145,
+      14146,
+      14147
     ],
     "14114": [
       14134,
