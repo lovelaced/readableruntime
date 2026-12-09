@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T13:13:24.937276Z",
+  "last_updated": "2026-12-09T14:42:26.637860Z",
   "runtime_sdk_versions": {
     "v1.4.0": {
       "sdk_version": "stable2409-4",
@@ -54196,6 +54196,35 @@
       "is_direct": false,
       "from_master": true
     },
+    "14040": {
+      "number": "14040",
+      "title": "ci: pin parity-publish to a master commit to keep check-publish-compile green after releases",
+      "author": "iulianbarbu",
+      "merged_at": "2026-12-03T08:33:26Z",
+      "labels": [
+        "R0-silent",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14040",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14154": {
+      "number": "14154",
+      "title": "[stable2611 Backport #14040] ci: pin parity-publish to a master commit to keep check-publish-compile green after releases",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-08T14:00:57Z",
+      "labels": [
+        "A3-backport",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14154",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14040
+    },
     "14147": {
       "number": "14147",
       "title": "[stable2611 Backport #13964] xcm: fee traders handle a zero fee or refund",
@@ -54267,6 +54296,20 @@
       "is_backport": true,
       "original_pr": 13992
     },
+    "14059": {
+      "number": "14059",
+      "title": "[stable2611 Backport #13848] fix(grandpa): prevent finality sync stalls on restart when headers are synced past best",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-09T13:23:28Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14059",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 13848
+    },
     "14029": {
       "number": "14029",
       "title": "pallet-recovery: fix try_state check 5b for zero security deposit",
@@ -54281,6 +54324,22 @@
       "is_direct": true,
       "is_backport": true,
       "original_pr": 14024
+    },
+    "14012": {
+      "number": "14012",
+      "title": "[stable2611] generate-bags: add runtime-benchmarks feature; pallet-revive: build with alloy-trie 0.9.9",
+      "author": "iulianbarbu",
+      "merged_at": "2026-12-09T12:17:53Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T0-node",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14012",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 11940
     },
     "13993": {
       "number": "13993",
@@ -88238,11 +88297,14 @@
     "13093": 12877,
     "13083": 13037,
     "13055": 13045,
+    "14154": 14040,
     "14147": 13964,
     "14136": 14114,
     "14125": 14097,
     "14061": 13992,
+    "14059": 13848,
     "14029": 14024,
+    "14012": 11940,
     "13978": 13947,
     "13974": 13963,
     "12021": 12017,
@@ -90477,7 +90539,8 @@
       12337
     ],
     "13848": [
-      14058
+      14058,
+      14059
     ],
     "13947": [
       13977,
@@ -90558,11 +90621,17 @@
     "12877": [
       13093
     ],
+    "14040": [
+      14154
+    ],
     "13992": [
       14061
     ],
     "14024": [
       14029
+    ],
+    "11940": [
+      14012
     ],
     "10950": [
       10951
