@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T14:42:26.637860Z",
+  "last_updated": "2026-12-10T16:51:56.701523Z",
   "runtime_sdk_versions": {
     "v1.4.0": {
       "sdk_version": "stable2409-4",
@@ -38160,6 +38160,39 @@
       "is_direct": false,
       "from_master": true
     },
+    "14229": {
+      "number": "14229",
+      "title": "Bump parity-publish to the latest version (0.10.19)",
+      "author": "EgorPopelyaev",
+      "merged_at": "2026-12-09T18:34:28Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "A4-backport-stable2603",
+        "A4-backport-stable2606",
+        "R0-silent",
+        "A4-backport-stable2609",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14229",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14240": {
+      "number": "14240",
+      "title": "[stable2603 Backport #14229] Bump parity-publish to the latest version (0.10.19)",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-10T11:41:54Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14240",
+      "branch": "stable2603",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14229
+    },
     "13996": {
       "number": "13996",
       "title": "[stable2603] Post crates release activities for stable2603-9",
@@ -44183,6 +44216,33 @@
       "is_direct": false,
       "from_master": true
     },
+    "14260": {
+      "number": "14260",
+      "title": "[stable2606] Post crates release activities for stable2606-6",
+      "author": "ptech-polkadotsdk-release-writer[bot]",
+      "merged_at": "2026-12-10T16:34:53Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14260",
+      "branch": "stable2606",
+      "is_direct": true
+    },
+    "14241": {
+      "number": "14241",
+      "title": "[stable2606 Backport #14229] Bump parity-publish to the latest version (0.10.19)",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-10T10:18:05Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14241",
+      "branch": "stable2606",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14229
+    },
     "13964": {
       "number": "13964",
       "title": "xcm: fee traders handle a zero fee or refund",
@@ -44277,6 +44337,37 @@
       "is_direct": true,
       "is_backport": true,
       "original_pr": 14097
+    },
+    "13848": {
+      "number": "13848",
+      "title": "fix(grandpa): prevent finality sync stalls on restart when headers are synced past best",
+      "author": "blakebyrnes",
+      "merged_at": "2026-11-30T16:42:01Z",
+      "labels": [
+        "T0-node",
+        "A4-backport-stable2603",
+        "A4-backport-stable2606",
+        "A4-backport-stable2609",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13848",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14057": {
+      "number": "14057",
+      "title": "[stable2606 Backport #13848] fix(grandpa): prevent finality sync stalls on restart when headers are synced past best",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-10T11:25:21Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14057",
+      "branch": "stable2606",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 13848
     },
     "13963": {
       "number": "13963",
@@ -50089,6 +50180,21 @@
       "is_direct": false,
       "from_master": true
     },
+    "14242": {
+      "number": "14242",
+      "title": "[stable2609 Backport #14229] Bump parity-publish to the latest version (0.10.19)",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-10T16:34:48Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14242",
+      "branch": "stable2609",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14229
+    },
     "14146": {
       "number": "14146",
       "title": "[stable2609 Backport #13964] xcm: fee traders handle a zero fee or refund",
@@ -50131,23 +50237,6 @@
       "is_direct": true,
       "is_backport": true,
       "original_pr": 14097
-    },
-    "13848": {
-      "number": "13848",
-      "title": "fix(grandpa): prevent finality sync stalls on restart when headers are synced past best",
-      "author": "blakebyrnes",
-      "merged_at": "2026-11-30T16:42:01Z",
-      "labels": [
-        "T0-node",
-        "A4-backport-stable2603",
-        "A4-backport-stable2606",
-        "A4-backport-stable2609",
-        "A4-backport-stable2611"
-      ],
-      "url": "https://github.com/paritytech/polkadot-sdk/pull/13848",
-      "branch": "master",
-      "is_direct": false,
-      "from_master": true
     },
     "14058": {
       "number": "14058",
@@ -54196,6 +54285,48 @@
       "is_direct": false,
       "from_master": true
     },
+    "14243": {
+      "number": "14243",
+      "title": "[stable2611 Backport #14229] Bump parity-publish to the latest version (0.10.19)",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-10T10:48:11Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14243",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14229
+    },
+    "12673": {
+      "number": "12673",
+      "title": "pallet-revive: cold/hot pricing for calls, transfers, code loads and contract creation, and limits for transfer and send receivers",
+      "author": "marian-radu",
+      "merged_at": "2026-12-02T17:32:52Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12673",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14234": {
+      "number": "14234",
+      "title": "[stable2611 Backport #12673 #14063 #14151] pallet-revive: cold/hot pricing, ordered migrations, contract account deposit",
+      "author": "athei",
+      "merged_at": "2026-12-09T22:33:53Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14234",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 12673
+    },
     "14040": {
       "number": "14040",
       "title": "ci: pin parity-publish to a master commit to keep check-publish-compile green after releases",
@@ -54267,6 +54398,62 @@
       "is_direct": true,
       "is_backport": true,
       "original_pr": 14097
+    },
+    "13925": {
+      "number": "13925",
+      "title": "network/webrtc: Contain panics coming from `str0m`",
+      "author": "dmitry-markin",
+      "merged_at": "2026-12-04T18:04:04Z",
+      "labels": [
+        "T0-node",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13925",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14119": {
+      "number": "14119",
+      "title": "[stable2611 Backport #13925] network/webrtc: Contain panics coming from `str0m`",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-10T08:31:57Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14119",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 13925
+    },
+    "14103": {
+      "number": "14103",
+      "title": "pallet-revive: explicitly reject any tx from the zero address",
+      "author": "xermicus",
+      "merged_at": "2026-12-03T15:26:36Z",
+      "labels": [
+        "T7-smart_contracts",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14103",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14104": {
+      "number": "14104",
+      "title": "[stable2611 Backport #14103] pallet-revive: explicitly reject any tx from the zero address",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-09T17:55:26Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14104",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14103
     },
     "13992": {
       "number": "13992",
@@ -83303,15 +83490,6 @@
         "from_master": true
       }
     ],
-    "10165": [
-      {
-        "runtime_version": "2.4.0",
-        "sdk_version": "stable2606-1",
-        "sdk_branch": "stable2606",
-        "source_branch": "stable2606",
-        "from_master": true
-      }
-    ],
     "12214": [
       {
         "runtime_version": "2.4.0",
@@ -83331,6 +83509,15 @@
       }
     ],
     "12216": [
+      {
+        "runtime_version": "2.4.0",
+        "sdk_version": "stable2606-1",
+        "sdk_branch": "stable2606",
+        "source_branch": "stable2606",
+        "from_master": true
+      }
+    ],
+    "10165": [
       {
         "runtime_version": "2.4.0",
         "sdk_version": "stable2606-1",
@@ -88030,6 +88217,7 @@
     "10378": 10232,
     "10374": 9685,
     "10358": 10351,
+    "14240": 14229,
     "13959": 13909,
     "13956": 13816,
     "13832": 13827,
@@ -88138,9 +88326,11 @@
     "11074": 11069,
     "11067": 10917,
     "11058": 11055,
+    "14241": 14229,
     "14145": 13964,
     "14134": 14114,
     "14123": 14097,
+    "14057": 13848,
     "13972": 13963,
     "13960": 13909,
     "13957": 13816,
@@ -88224,6 +88414,7 @@
     "12377": 12282,
     "12360": 12357,
     "12337": 12314,
+    "14242": 14229,
     "14146": 13964,
     "14135": 14114,
     "14124": 14097,
@@ -88297,10 +88488,14 @@
     "13093": 12877,
     "13083": 13037,
     "13055": 13045,
+    "14243": 14229,
+    "14234": 12673,
     "14154": 14040,
     "14147": 13964,
     "14136": 14114,
     "14125": 14097,
+    "14119": 13925,
+    "14104": 14103,
     "14061": 13992,
     "14059": 13848,
     "14029": 14024,
@@ -90077,6 +90272,12 @@
     "9685": [
       10374
     ],
+    "14229": [
+      14240,
+      14241,
+      14242,
+      14243
+    ],
     "13909": [
       13959,
       13960,
@@ -90293,6 +90494,11 @@
       14123,
       14124,
       14125
+    ],
+    "13848": [
+      14057,
+      14058,
+      14059
     ],
     "13963": [
       13972,
@@ -90538,10 +90744,6 @@
     "12314": [
       12337
     ],
-    "13848": [
-      14058,
-      14059
-    ],
     "13947": [
       13977,
       13978
@@ -90621,8 +90823,17 @@
     "12877": [
       13093
     ],
+    "12673": [
+      14234
+    ],
     "14040": [
       14154
+    ],
+    "13925": [
+      14119
+    ],
+    "14103": [
+      14104
     ],
     "13992": [
       14061
