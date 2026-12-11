@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T16:51:56.701523Z",
+  "last_updated": "2026-12-11T18:04:38.743112Z",
   "runtime_sdk_versions": {
     "v1.4.0": {
       "sdk_version": "stable2409-4",
@@ -230,6 +230,12 @@
       "new_prs": 2
     },
     "v2.7.1": {
+      "sdk_version": "stable2611",
+      "release_date": "2026-11-26T10:17:08Z",
+      "total_prs": 0,
+      "new_prs": 0
+    },
+    "v2.7.2": {
       "sdk_version": "stable2611",
       "release_date": "2026-11-26T10:17:08Z",
       "total_prs": 0,
@@ -38193,6 +38199,39 @@
       "is_backport": true,
       "original_pr": 14229
     },
+    "13964": {
+      "number": "13964",
+      "title": "xcm: fee traders handle a zero fee or refund",
+      "author": "daiagi",
+      "merged_at": "2026-12-07T11:10:51Z",
+      "labels": [
+        "T6-XCM",
+        "T9-cumulus",
+        "A4-backport-stable2603",
+        "A4-backport-stable2606",
+        "A4-backport-stable2609",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13964",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14144": {
+      "number": "14144",
+      "title": "[stable2603 Backport #13964] xcm: fee traders handle a zero fee or refund",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-11T15:56:42Z",
+      "labels": [
+        "T6-XCM",
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14144",
+      "branch": "stable2603",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 13964
+    },
     "13996": {
       "number": "13996",
       "title": "[stable2603] Post crates release activities for stable2603-9",
@@ -44216,6 +44255,68 @@
       "is_direct": false,
       "from_master": true
     },
+    "14258": {
+      "number": "14258",
+      "title": "UMP: Store the size of the Pending queue",
+      "author": "serban300",
+      "merged_at": "2026-12-11T09:00:29Z",
+      "labels": [
+        "T6-XCM",
+        "T9-cumulus",
+        "A4-backport-stable2606",
+        "A4-backport-stable2609",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14258",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14278": {
+      "number": "14278",
+      "title": "[stable2606 Backport #14258] UMP: Store the size of the Pending queue",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-11T10:07:40Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14278",
+      "branch": "stable2606",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14258
+    },
+    "14265": {
+      "number": "14265",
+      "title": "XCMP: Make max page size check consistent",
+      "author": "serban300",
+      "merged_at": "2026-12-10T23:07:57Z",
+      "labels": [
+        "T6-XCM",
+        "T9-cumulus",
+        "A4-backport-stable2606",
+        "A4-backport-stable2609",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14265",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14269": {
+      "number": "14269",
+      "title": "[stable2606 Backport #14265] XCMP: Make max page size check consistent",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-11T06:51:24Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14269",
+      "branch": "stable2606",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14265
+    },
     "14260": {
       "number": "14260",
       "title": "[stable2606] Post crates release activities for stable2606-6",
@@ -44242,24 +44343,6 @@
       "is_direct": true,
       "is_backport": true,
       "original_pr": 14229
-    },
-    "13964": {
-      "number": "13964",
-      "title": "xcm: fee traders handle a zero fee or refund",
-      "author": "daiagi",
-      "merged_at": "2026-12-07T11:10:51Z",
-      "labels": [
-        "T6-XCM",
-        "T9-cumulus",
-        "A4-backport-stable2603",
-        "A4-backport-stable2606",
-        "A4-backport-stable2609",
-        "A4-backport-stable2611"
-      ],
-      "url": "https://github.com/paritytech/polkadot-sdk/pull/13964",
-      "branch": "master",
-      "is_direct": false,
-      "from_master": true
     },
     "14145": {
       "number": "14145",
@@ -50180,6 +50263,65 @@
       "is_direct": false,
       "from_master": true
     },
+    "14279": {
+      "number": "14279",
+      "title": "[stable2609 Backport #14258] UMP: Store the size of the Pending queue",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-11T10:07:33Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14279",
+      "branch": "stable2609",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14258
+    },
+    "14120": {
+      "number": "14120",
+      "title": "Nested error on message queue was not being mapped",
+      "author": "franciscoaguirre",
+      "merged_at": "2026-12-11T05:00:55Z",
+      "labels": [
+        "A4-backport-stable2512",
+        "A4-backport-stable2603",
+        "A4-backport-stable2606",
+        "A4-backport-stable2609",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14120",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14275": {
+      "number": "14275",
+      "title": "[stable2609 Backport #14120] Nested error on message queue was not being mapped",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-11T13:40:36Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14275",
+      "branch": "stable2609",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14120
+    },
+    "14270": {
+      "number": "14270",
+      "title": "[stable2609 Backport #14265] XCMP: Make max page size check consistent",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-11T06:51:02Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14270",
+      "branch": "stable2609",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14265
+    },
     "14242": {
       "number": "14242",
       "title": "[stable2609 Backport #14229] Bump parity-publish to the latest version (0.10.19)",
@@ -54285,6 +54427,62 @@
       "is_direct": false,
       "from_master": true
     },
+    "14280": {
+      "number": "14280",
+      "title": "[stable2611 Backport #14258] UMP: Store the size of the Pending queue",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-11T10:08:31Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14280",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14258
+    },
+    "14271": {
+      "number": "14271",
+      "title": "[stable2611 Backport #14265] XCMP: Make max page size check consistent",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-11T06:50:37Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14271",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14265
+    },
+    "14244": {
+      "number": "14244",
+      "title": "pallet-revive: monotonic consumed weight",
+      "author": "xermicus",
+      "merged_at": "2026-12-10T07:58:13Z",
+      "labels": [
+        "T7-smart_contracts",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14244",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14251": {
+      "number": "14251",
+      "title": "[stable2611 Backport #14244] pallet-revive: monotonic consumed weight",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-11T13:32:27Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14251",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14244
+    },
     "14243": {
       "number": "14243",
       "title": "[stable2611 Backport #14229] Bump parity-publish to the latest version (0.10.19)",
@@ -54299,6 +54497,37 @@
       "is_direct": true,
       "is_backport": true,
       "original_pr": 14229
+    },
+    "14162": {
+      "number": "14162",
+      "title": "templates: remove the try-runtime feature from the nodes",
+      "author": "iulianbarbu",
+      "merged_at": "2026-12-09T16:04:10Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T17-Templates",
+        "R0-silent",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14162",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14235": {
+      "number": "14235",
+      "title": "[stable2611 Backport #14162] templates: remove the try-runtime feature from the nodes",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-10T17:29:38Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14235",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14162
     },
     "12673": {
       "number": "12673",
@@ -88218,6 +88447,7 @@
     "10374": 9685,
     "10358": 10351,
     "14240": 14229,
+    "14144": 13964,
     "13959": 13909,
     "13956": 13816,
     "13832": 13827,
@@ -88326,6 +88556,8 @@
     "11074": 11069,
     "11067": 10917,
     "11058": 11055,
+    "14278": 14258,
+    "14269": 14265,
     "14241": 14229,
     "14145": 13964,
     "14134": 14114,
@@ -88414,6 +88646,9 @@
     "12377": 12282,
     "12360": 12357,
     "12337": 12314,
+    "14279": 14258,
+    "14275": 14120,
+    "14270": 14265,
     "14242": 14229,
     "14146": 13964,
     "14135": 14114,
@@ -88488,7 +88723,11 @@
     "13093": 12877,
     "13083": 13037,
     "13055": 13045,
+    "14280": 14258,
+    "14271": 14265,
+    "14251": 14244,
     "14243": 14229,
+    "14235": 14162,
     "14234": 12673,
     "14154": 14040,
     "14147": 13964,
@@ -90278,6 +90517,12 @@
       14242,
       14243
     ],
+    "13964": [
+      14144,
+      14145,
+      14146,
+      14147
+    ],
     "13909": [
       13959,
       13960,
@@ -90480,10 +90725,15 @@
     "10917": [
       11067
     ],
-    "13964": [
-      14145,
-      14146,
-      14147
+    "14258": [
+      14278,
+      14279,
+      14280
+    ],
+    "14265": [
+      14269,
+      14270,
+      14271
     ],
     "14114": [
       14134,
@@ -90744,6 +90994,9 @@
     "12314": [
       12337
     ],
+    "14120": [
+      14275
+    ],
     "13947": [
       13977,
       13978
@@ -90822,6 +91075,12 @@
     ],
     "12877": [
       13093
+    ],
+    "14244": [
+      14251
+    ],
+    "14162": [
+      14235
     ],
     "12673": [
       14234

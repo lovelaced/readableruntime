@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:51:56.698247Z",
+  "generated_at": "2026-12-11T18:04:38.739786Z",
   "methodology": "branch-aware-comprehensive",
   "runtime_mappings": {
     "v1.4.0": {
@@ -400,7 +400,7 @@
         "polkadot-primitives": "23.0.0",
         "sp-runtime": "46.0.0"
       },
-      "branch_pr_count": 491,
+      "branch_pr_count": 492,
       "included_branches": [
         "stable2603"
       ],
@@ -415,7 +415,7 @@
         "polkadot-primitives": "23.0.0",
         "sp-runtime": "46.0.0"
       },
-      "branch_pr_count": 491,
+      "branch_pr_count": 492,
       "included_branches": [
         "stable2603"
       ],
@@ -430,7 +430,7 @@
         "polkadot-primitives": "23.0.0",
         "sp-runtime": "46.0.0"
       },
-      "branch_pr_count": 491,
+      "branch_pr_count": 492,
       "included_branches": [
         "stable2603"
       ],
@@ -493,7 +493,7 @@
         "polkadot-primitives": "25.0.0",
         "sp-runtime": "48.0.0"
       },
-      "branch_pr_count": 422,
+      "branch_pr_count": 424,
       "included_branches": [
         "stable2606"
       ],
@@ -508,7 +508,7 @@
         "polkadot-primitives": "25.0.0",
         "sp-runtime": "48.0.0"
       },
-      "branch_pr_count": 422,
+      "branch_pr_count": 424,
       "included_branches": [
         "stable2606"
       ],
@@ -523,7 +523,7 @@
         "polkadot-primitives": "25.0.0",
         "sp-runtime": "48.0.0"
       },
-      "branch_pr_count": 422,
+      "branch_pr_count": 424,
       "included_branches": [
         "stable2606"
       ],
@@ -538,7 +538,7 @@
         "polkadot-primitives": "25.0.0",
         "sp-runtime": "48.0.0"
       },
-      "branch_pr_count": 422,
+      "branch_pr_count": 424,
       "included_branches": [
         "stable2606"
       ],
@@ -553,7 +553,7 @@
         "polkadot-primitives": "25.0.0",
         "sp-runtime": "48.0.0"
       },
-      "branch_pr_count": 422,
+      "branch_pr_count": 424,
       "included_branches": [
         "stable2606"
       ],
@@ -568,7 +568,7 @@
         "polkadot-primitives": "26.0.0",
         "sp-runtime": "49.0.0"
       },
-      "branch_pr_count": 318,
+      "branch_pr_count": 321,
       "included_branches": [
         "stable2609"
       ],
@@ -583,7 +583,7 @@
         "polkadot-primitives": "27.0.0",
         "sp-runtime": "50.0.0"
       },
-      "branch_pr_count": 16,
+      "branch_pr_count": 20,
       "included_branches": [
         "stable2611"
       ],
@@ -598,7 +598,22 @@
         "polkadot-primitives": "27.0.0",
         "sp-runtime": "50.0.0"
       },
-      "branch_pr_count": 16,
+      "branch_pr_count": 20,
+      "included_branches": [
+        "stable2611"
+      ],
+      "actual_pr_count": 0
+    },
+    "v2.7.2": {
+      "sdk_tag": "stable2611",
+      "sdk_branch": "stable2611",
+      "sdk_date": "2026-11-26T10:17:08Z",
+      "package_versions": {
+        "frame-support": "50.0.0",
+        "polkadot-primitives": "27.0.0",
+        "sp-runtime": "50.0.0"
+      },
+      "branch_pr_count": 20,
       "included_branches": [
         "stable2611"
       ],
@@ -814,6 +829,26 @@
         "polkadot-primitives": "7.0.0",
         "sp-runtime": "31.0.1",
         "frame-support": "28.0.0"
+      }
+    },
+    "stable2606-6": {
+      "commit": "1fd4f919392e4c5da54890ed95a1f428474ff8af",
+      "date": "2026-12-10T16:34:52Z",
+      "branch": "stable2606",
+      "package_versions": {
+        "polkadot-primitives": "25.0.0",
+        "sp-runtime": "48.0.0",
+        "frame-support": "48.1.2"
+      }
+    },
+    "stable2606-6-rc1": {
+      "commit": "1fd4f919392e4c5da54890ed95a1f428474ff8af",
+      "date": "2026-12-10T16:34:52Z",
+      "branch": "stable2606",
+      "package_versions": {
+        "polkadot-primitives": "25.0.0",
+        "sp-runtime": "48.0.0",
+        "frame-support": "48.1.2"
       }
     },
     "stable2606-5": {
@@ -2980,7 +3015,7 @@
         "stable2611-rc1"
       ],
       "created_date": "2026-11-23T17:16:31Z",
-      "pr_count": 16
+      "pr_count": 20
     },
     "stable2609": {
       "tags": [
@@ -2996,7 +3031,7 @@
         "stable2609-1-rc1"
       ],
       "created_date": "2026-08-30T04:45:44Z",
-      "pr_count": 318
+      "pr_count": 321
     },
     "stable2606": {
       "tags": [
@@ -3005,6 +3040,8 @@
         "stable2606-rc3",
         "stable2606-rc2",
         "stable2606-rc1",
+        "stable2606-6",
+        "stable2606-6-rc1",
         "stable2606-5",
         "stable2606-5-rc1",
         "stable2606-4",
@@ -3017,7 +3054,7 @@
         "stable2606-1-rc1"
       ],
       "created_date": "2026-06-02T07:18:53Z",
-      "pr_count": 422
+      "pr_count": 424
     },
     "stable2603": {
       "tags": [
@@ -3050,7 +3087,7 @@
         "stable2603-1-rc1"
       ],
       "created_date": "2026-03-17T14:28:29Z",
-      "pr_count": 491
+      "pr_count": 492
     },
     "stable2512": {
       "tags": [
@@ -3302,9 +3339,9 @@
     }
   },
   "statistics": {
-    "total_sdk_tags": 235,
+    "total_sdk_tags": 237,
     "total_branches": 20,
-    "total_prs_tracked": 4118,
-    "runtime_releases_mapped": 39
+    "total_prs_tracked": 4133,
+    "runtime_releases_mapped": 40
   }
 }
