@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:13:41.973080Z",
+  "generated_at": "2026-12-15T21:36:40.860938Z",
   "methodology": "branch-aware-comprehensive",
   "runtime_mappings": {
     "v1.4.0": {
@@ -2317,6 +2317,7 @@
       "branch": "stable2503",
       "package_versions": {
         "polkadot-primitives": "18.1.0",
+        "sp-runtime": "41.1.0",
         "frame-support": "40.1.0"
       }
     },
