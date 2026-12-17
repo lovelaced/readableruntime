@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:29:43.073152Z",
+  "generated_at": "2026-12-17T08:28:45.919476Z",
   "methodology": "branch-aware-comprehensive",
   "runtime_mappings": {
     "v1.4.0": {
@@ -2961,6 +2961,16 @@
         "frame-support": "28.0.0"
       }
     },
+    "stable2612": {
+      "commit": "c94af409e30703d57033b5ca7a7459ec47a65e9e",
+      "date": "2026-12-17T06:55:06Z",
+      "branch": "stable2612",
+      "package_versions": {
+        "polkadot-primitives": "7.0.0",
+        "sp-runtime": "31.0.1",
+        "frame-support": "28.0.0"
+      }
+    },
     "stable4455": {
       "commit": "382ab3504227c5ac7c3a935cfbd38edaa8b47183",
       "date": "2026-11-30T15:43:02Z",
@@ -3327,6 +3337,11 @@
       "created_date": "2026-02-09T14:33:54Z",
       "pr_count": 228
     },
+    "stable2612": {
+      "tags": [],
+      "created_date": "2026-12-16T22:18:18Z",
+      "pr_count": 481
+    },
     "unstable2507": {
       "tags": [],
       "created_date": "2025-07-06T09:32:11Z",
@@ -3339,9 +3354,9 @@
     }
   },
   "statistics": {
-    "total_sdk_tags": 237,
-    "total_branches": 20,
-    "total_prs_tracked": 4133,
+    "total_sdk_tags": 238,
+    "total_branches": 21,
+    "total_prs_tracked": 4523,
     "runtime_releases_mapped": 40
   }
 }

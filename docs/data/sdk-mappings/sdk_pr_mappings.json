@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T13:29:43.075595Z",
+  "last_updated": "2026-12-17T08:28:45.922463Z",
   "runtime_sdk_versions": {
     "v1.4.0": {
       "sdk_version": "stable2409-4",
@@ -26769,7 +26769,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13094",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -26801,7 +26801,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13037",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -32129,7 +32129,7 @@
         "A4-backport-stable2606"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13827",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -32186,7 +32186,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13221",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -38180,7 +38180,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14229",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -38213,7 +38213,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13964",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -38256,7 +38256,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13909",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -38287,7 +38287,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13816",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -38344,7 +38344,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13601",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -38472,7 +38472,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13130",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -38519,7 +38519,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13045",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44268,7 +44268,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14258",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44299,7 +44299,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14265",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44370,7 +44370,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14114",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44403,7 +44403,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14097",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44434,7 +44434,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13848",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44464,7 +44464,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13963",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44521,7 +44521,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13258",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44550,7 +44550,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13364",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44579,7 +44579,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13620",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44608,7 +44608,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13613",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44652,7 +44652,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13673",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44681,7 +44681,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13720",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44711,7 +44711,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13413",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44741,7 +44741,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13704",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44770,7 +44770,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13722",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44800,7 +44800,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13748",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44830,7 +44830,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13621",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44860,7 +44860,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13230",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44901,7 +44901,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13689",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44942,7 +44942,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13690",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -44971,7 +44971,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13256",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45001,7 +45001,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13626",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45029,7 +45029,7 @@
         "T7-smart_contracts"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13617",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45059,7 +45059,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13678",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45088,7 +45088,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/12674",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45117,7 +45117,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13627",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45146,7 +45146,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13640",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45175,7 +45175,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/12318",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45202,7 +45202,7 @@
         "T7-smart_contracts"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13085",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45300,7 +45300,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/12569",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45479,7 +45479,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13320",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45509,7 +45509,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13318",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45538,7 +45538,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13366",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45568,7 +45568,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13337",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45597,7 +45597,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13009",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45626,7 +45626,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13282",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45712,7 +45712,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13153",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45771,7 +45771,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/12750",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45800,7 +45800,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13062",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45830,7 +45830,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13092",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -45911,7 +45911,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13059",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -46914,8 +46914,9 @@
         "R0-no-crate-publish-required"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13228",
-      "branch": "stable2606",
-      "is_direct": true
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
     },
     "12566": {
       "number": "12566",
@@ -50290,7 +50291,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14120",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -50405,7 +50406,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13947",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -50474,7 +50475,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13937",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -50501,7 +50502,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13780",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -50529,7 +50530,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13610",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -50585,7 +50586,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13878",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -50628,7 +50629,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13624",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -50710,7 +50711,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13736",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -50752,7 +50753,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13390",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -50810,7 +50811,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13742",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51018,7 +51019,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13637",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51074,7 +51075,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13598",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51157,7 +51158,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13562",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51185,7 +51186,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13525",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51214,7 +51215,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13541",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51255,7 +51256,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13043",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51297,7 +51298,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13419",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51326,7 +51327,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13437",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51366,7 +51367,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13421",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51406,7 +51407,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13400",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51489,7 +51490,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/12396",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51599,7 +51600,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13061",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51627,7 +51628,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13126",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51656,7 +51657,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13161",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51684,7 +51685,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13131",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51726,7 +51727,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/12843",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51826,7 +51827,7 @@
         "A4-backport-stable2609"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/12877",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -51882,8 +51883,9 @@
         "R0-no-crate-publish-required"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13823",
-      "branch": "stable2609",
-      "is_direct": true
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
     },
     "13672": {
       "number": "13672",
@@ -51895,8 +51897,9 @@
         "R0-silent"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13672",
-      "branch": "stable2609",
-      "is_direct": true
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
     },
     "13468": {
       "number": "13468",
@@ -51908,8 +51911,9 @@
         "R0-silent"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13468",
-      "branch": "stable2609",
-      "is_direct": true
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
     },
     "13018": {
       "number": "13018",
@@ -54465,7 +54469,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14244",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -54510,7 +54514,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14162",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -54538,7 +54542,7 @@
         "T7-smart_contracts"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/12673",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -54566,7 +54570,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14040",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -54638,7 +54642,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13925",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -54666,7 +54670,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14103",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -54694,7 +54698,7 @@
         "A4-backport-stable2611"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/13992",
-      "branch": "master",
+      "branch": "stable2612",
       "is_direct": false,
       "from_master": true
     },
@@ -54806,8 +54810,5233 @@
         "R0-no-crate-publish-required"
       ],
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14011",
-      "branch": "stable2611",
-      "is_direct": true
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14325": {
+      "number": "14325",
+      "title": "BABE: restore epoch changes when the inner import does not import the block",
+      "author": "Klapeyron",
+      "merged_at": "2026-12-15T17:17:11Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14325",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14324": {
+      "number": "14324",
+      "title": "statement-store limit subscribtions per connections for statements subscribe",
+      "author": "P1sar",
+      "merged_at": "2026-12-16T09:12:06Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14324",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14316": {
+      "number": "14316",
+      "title": "Bulletin Westend: regenerate runtime weights",
+      "author": "karolk91",
+      "merged_at": "2026-12-14T23:49:07Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14316",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14311": {
+      "number": "14311",
+      "title": "UMP signal fixes",
+      "author": "sandreim",
+      "merged_at": "2026-12-15T06:34:57Z",
+      "labels": [
+        "T8-polkadot"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14311",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14308": {
+      "number": "14308",
+      "title": "Increase ranges in benchmarks",
+      "author": "franciscoaguirre",
+      "merged_at": "2026-12-16T15:23:31Z",
+      "labels": [
+        "T12-benchmarks"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14308",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14305": {
+      "number": "14305",
+      "title": "BABE: Fix bug when best block weight is deleted while importing another block ",
+      "author": "bkchr",
+      "merged_at": "2026-12-14T22:40:53Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14305",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14304": {
+      "number": "14304",
+      "title": "pvf: improve execute queue",
+      "author": "michalkucharczyk",
+      "merged_at": "2026-12-15T09:10:19Z",
+      "labels": [
+        "T0-node",
+        "T8-polkadot"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14304",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14302": {
+      "number": "14302",
+      "title": "Proxy and recovery hash call weight",
+      "author": "franciscoaguirre",
+      "merged_at": "2026-12-15T18:48:15Z",
+      "labels": [
+        "T12-benchmarks"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14302",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14298": {
+      "number": "14298",
+      "title": "pallet-revive: charge caller for PVM callee frame memory",
+      "author": "xermicus",
+      "merged_at": "2026-12-15T20:47:52Z",
+      "labels": [
+        "T7-smart_contracts",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14298",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14293": {
+      "number": "14293",
+      "title": "build(deps): bump the known_good_semver group across 1 directory with 6 updates",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-12-14T13:09:03Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14293",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14289": {
+      "number": "14289",
+      "title": "message-queue: Not only run integrity tests when `test` feature is enabled",
+      "author": "bkchr",
+      "merged_at": "2026-12-12T02:55:09Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14289",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14287": {
+      "number": "14287",
+      "title": "child-bounties: Remove old fee before adding new one",
+      "author": "bkchr",
+      "merged_at": "2026-12-11T20:24:21Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14287",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14284": {
+      "number": "14284",
+      "title": "Collator-protocol: allow one collation to be blocked",
+      "author": "sandreim",
+      "merged_at": "2026-12-14T17:55:52Z",
+      "labels": [
+        "T0-node",
+        "T8-polkadot"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14284",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14283": {
+      "number": "14283",
+      "title": "xcmp-queue: benchmarking adjustments",
+      "author": "serban300",
+      "merged_at": "2026-12-15T20:30:45Z",
+      "labels": [
+        "T6-XCM",
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14283",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14282": {
+      "number": "14282",
+      "title": "pallet-validator-collators: count only blocks of drawn validators",
+      "author": "sigurpol",
+      "merged_at": "2026-12-14T13:09:03Z",
+      "labels": [
+        "T14-system_parachains"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14282",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14267": {
+      "number": "14267",
+      "title": "RPC: Ensure that read proofs fit into the response",
+      "author": "bkchr",
+      "merged_at": "2026-12-11T10:36:39Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14267",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14262": {
+      "number": "14262",
+      "title": "pallet-preimages: Deny re-upload of preimages",
+      "author": "bkchr",
+      "merged_at": "2026-12-11T14:52:58Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14262",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14261": {
+      "number": "14261",
+      "title": "Remove `pallet-contracts`",
+      "author": "bkchr",
+      "merged_at": "2026-12-11T10:47:36Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14261",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14259": {
+      "number": "14259",
+      "title": "Apply depth limits globally + decrease the depth limit",
+      "author": "bkchr",
+      "merged_at": "2026-12-11T23:34:45Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14259",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14256": {
+      "number": "14256",
+      "title": "pallet-accumulate-and-forward: split credit passed to DealWithFeesSplit::on_unbalanced",
+      "author": "Stephenlawrence00",
+      "merged_at": "2026-12-11T11:31:26Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14256",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14250": {
+      "number": "14250",
+      "title": "pallet-revive: bump alloy-core",
+      "author": "xermicus",
+      "merged_at": "2026-12-13T15:16:01Z",
+      "labels": [
+        "A3-backport",
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14250",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14238": {
+      "number": "14238",
+      "title": "statement-store: index only Kademlia peers in the DHT index",
+      "author": "AndreiEres",
+      "merged_at": "2026-12-10T12:53:51Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14238",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14232": {
+      "number": "14232",
+      "title": "bulletin chain pallets & westend runtime migration to SDK",
+      "author": "karolk91",
+      "merged_at": "2026-12-12T11:53:03Z",
+      "labels": [
+        "T1-FRAME",
+        "T2-pallets",
+        "T4-runtime_API"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14232",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14231": {
+      "number": "14231",
+      "title": "fatxpool: stop tracking transactions rejected at submission in events metrics",
+      "author": "michalkucharczyk",
+      "merged_at": "2026-12-09T18:34:28Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14231",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14226": {
+      "number": "14226",
+      "title": "nomination-pools: check stash_killed in pool_withdraw_unbonded",
+      "author": "sigurpol",
+      "merged_at": "2026-12-09T14:29:15Z",
+      "labels": [
+        "T1-FRAME",
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14226",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14177": {
+      "number": "14177",
+      "title": "[pallet-revive] Charge the modexp precompile from benchmarks",
+      "author": "athei",
+      "merged_at": "2026-12-15T00:05:37Z",
+      "labels": [
+        "T7-smart_contracts",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14177",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14174": {
+      "number": "14174",
+      "title": "Update `scale-codec` & `bounded-collections`",
+      "author": "bkchr",
+      "merged_at": "2026-12-09T16:51:40Z",
+      "labels": [
+        "T17-primitives"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14174",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14171": {
+      "number": "14171",
+      "title": "AHMv2: HRMP: just warn when migrated deposit is short.",
+      "author": "gui1117",
+      "merged_at": "2026-12-15T16:15:11Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14171",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14169": {
+      "number": "14169",
+      "title": "Make PVF logging optional",
+      "author": "bkchr",
+      "merged_at": "2026-12-08T22:36:09Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14169",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14161": {
+      "number": "14161",
+      "title": "statement-store: add a short hash index and a walk by topic that returns hashes",
+      "author": "playX18",
+      "merged_at": "2026-12-14T15:28:59Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14161",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14158": {
+      "number": "14158",
+      "title": "spec-msg: Move the protocol types into their own crate and switch them to single-use lanes",
+      "author": "yrong",
+      "merged_at": "2026-12-11T14:12:29Z",
+      "labels": [
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14158",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14151": {
+      "number": "14151",
+      "title": "pallet-revive: prepare for the PGas ED reclaim incentive",
+      "author": "xermicus",
+      "merged_at": "2026-12-09T12:17:07Z",
+      "labels": [
+        "T7-smart_contracts",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14151",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14130": {
+      "number": "14130",
+      "title": "Update to `trie-db` 0.34.0",
+      "author": "bkchr",
+      "merged_at": "2026-12-07T16:24:08Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14130",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14117": {
+      "number": "14117",
+      "title": "Refactor storage RPC to abort earlier",
+      "author": "skunert",
+      "merged_at": "2026-12-07T17:59:50Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14117",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14116": {
+      "number": "14116",
+      "title": "paras_inherent: stricter checks for core index",
+      "author": "sandreim",
+      "merged_at": "2026-12-07T09:00:53Z",
+      "labels": [
+        "T0-node",
+        "T8-polkadot"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14116",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14115": {
+      "number": "14115",
+      "title": "cumulus - resubmissions: visit cores least-queued first",
+      "author": "mchristou",
+      "merged_at": "2026-12-15T08:29:48Z",
+      "labels": [
+        "T9-cumulus",
+        "T20-low-latency"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14115",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14111": {
+      "number": "14111",
+      "title": "`pallet-core-fellowship`: charge `import_member` its own weight",
+      "author": "jessechejieh",
+      "merged_at": "2026-12-04T10:26:49Z",
+      "labels": [
+        "T1-FRAME",
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14111",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14110": {
+      "number": "14110",
+      "title": "Bump Jsonrpsee to 0.26.2",
+      "author": "skunert",
+      "merged_at": "2026-12-04T10:34:48Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14110",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14109": {
+      "number": "14109",
+      "title": "build(deps): bump the ci_dependencies group across 1 directory with 18 updates",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-12-14T20:01:10Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14109",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14108": {
+      "number": "14108",
+      "title": "Improve parathread deregistration",
+      "author": "bkchr",
+      "merged_at": "2026-12-07T17:59:50Z",
+      "labels": [
+        "T8-polkadot"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14108",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14107": {
+      "number": "14107",
+      "title": "consensus-common: take parachain head streams as arguments",
+      "author": "michalkucharczyk",
+      "merged_at": "2026-12-11T21:39:31Z",
+      "labels": [
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14107",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14102": {
+      "number": "14102",
+      "title": "Bump WAH spec_version to 1_026_002",
+      "author": "eduardspa",
+      "merged_at": "2026-12-03T14:07:50Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14102",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14101": {
+      "number": "14101",
+      "title": "statement-networking: add statement/staging protocol",
+      "author": "playX18",
+      "merged_at": "2026-12-08T08:29:44Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14101",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14100": {
+      "number": "14100",
+      "title": "sync-templates: sign the commits of the sync PRs",
+      "author": "iulianbarbu",
+      "merged_at": "2026-12-03T22:05:50Z",
+      "labels": [
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14100",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14099": {
+      "number": "14099",
+      "title": "xcm: validate `Assets` invariants when converting between versions",
+      "author": "acatangiu",
+      "merged_at": "2026-12-04T18:32:21Z",
+      "labels": [
+        "T6-XCM"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14099",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14089": {
+      "number": "14089",
+      "title": "frame-support: name the missing pub use pallet::* in the runtime macro error",
+      "author": "novami",
+      "merged_at": "2026-12-06T21:34:27Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14089",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14084": {
+      "number": "14084",
+      "title": "pallet-nfts: report only newly locked properties in ItemPropertiesLocked",
+      "author": "novami",
+      "merged_at": "2026-12-02T16:33:40Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14084",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14082": {
+      "number": "14082",
+      "title": "Fix `zombienet-polkadot-v4-parachain-throughput-single-collator-rpo1`",
+      "author": "serban300",
+      "merged_at": "2026-12-02T14:20:20Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14082",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14075": {
+      "number": "14075",
+      "title": "statement-store: do not block the RPC thread in add_filter",
+      "author": "novami",
+      "merged_at": "2026-12-16T15:11:20Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14075",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14063": {
+      "number": "14063",
+      "title": "pallet-revive: order migrations, split PGAS conversion from v4, rekey account maps",
+      "author": "athei",
+      "merged_at": "2026-12-09T07:44:54Z",
+      "labels": [
+        "T7-smart_contracts",
+        "A4-backport-stable2611"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14063",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14062": {
+      "number": "14062",
+      "title": "sc-client-db: keep justifications of pinned displaced blocks",
+      "author": "novami",
+      "merged_at": "2026-12-03T00:20:15Z",
+      "labels": [
+        "T0-node",
+        "I2-bug"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14062",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14054": {
+      "number": "14054",
+      "title": "grandpa: apply warp proof hard forks in set order",
+      "author": "lexnv",
+      "merged_at": "2026-12-01T21:01:06Z",
+      "labels": [],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14054",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14053": {
+      "number": "14053",
+      "title": "sync/justification: Retry a justification with another peer after a failed import",
+      "author": "lexnv",
+      "merged_at": "2026-12-03T15:02:38Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14053",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14052": {
+      "number": "14052",
+      "title": "grandpa: check justification signatures before the vote ancestry",
+      "author": "lexnv",
+      "merged_at": "2026-12-07T12:25:13Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14052",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14051": {
+      "number": "14051",
+      "title": "cumulus-test-service: add --drop-first-runtime-upgrade-collation to catch V2 upgrade block resubmission",
+      "author": "mchristou",
+      "merged_at": "2026-12-15T08:17:41Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14051",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14048": {
+      "number": "14048",
+      "title": "statement-store: check one peer as a routing target in the initial sync",
+      "author": "playX18",
+      "merged_at": "2026-12-07T05:19:40Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14048",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14047": {
+      "number": "14047",
+      "title": "Remove `frame/honzon` as it was superseded",
+      "author": "bkchr",
+      "merged_at": "2026-11-30T12:09:53Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14047",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14045": {
+      "number": "14045",
+      "title": "grandpa: stop persisting concluded rounds",
+      "author": "novami",
+      "merged_at": "2026-11-30T14:45:01Z",
+      "labels": [
+        "T0-node",
+        "I5-enhancement"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14045",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14038": {
+      "number": "14038",
+      "title": "pallet-recovery: fix try_state check 5b for zero security deposit",
+      "author": "rockbmb",
+      "merged_at": "2026-11-28T23:08:59Z",
+      "labels": [
+        "T2-pallets",
+        "T10-tests"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14038",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14037": {
+      "number": "14037",
+      "title": "pallet-revive: build with alloy-trie 0.9.9",
+      "author": "iulianbarbu",
+      "merged_at": "2026-12-08T13:43:45Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14037",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14035": {
+      "number": "14035",
+      "title": "fatxpool: fix dropped watcher leaking entries",
+      "author": "michalkucharczyk",
+      "merged_at": "2026-11-30T18:01:53Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14035",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14032": {
+      "number": "14032",
+      "title": "pallet-elections-phragmen: route kicked-member slash to KickedMember",
+      "author": "sigurpol",
+      "merged_at": "2026-11-27T20:34:55Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14032",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14030": {
+      "number": "14030",
+      "title": "Add `is_global_address` helper to `sc-network` and remove some duplicated code",
+      "author": "tdimitrov",
+      "merged_at": "2026-12-02T15:33:38Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14030",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14028": {
+      "number": "14028",
+      "title": "Replace `force_enable_webrtc` with `disable_webrtc`",
+      "author": "serban300",
+      "merged_at": "2026-12-07T15:34:25Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14028",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14026": {
+      "number": "14026",
+      "title": "Westend: move Bulletin to system parachain 1010",
+      "author": "sigurpol",
+      "merged_at": "2026-12-01T10:49:53Z",
+      "labels": [
+        "T14-system_parachains"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14026",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14014": {
+      "number": "14014",
+      "title": "Clarify that scheduler priority never bypasses MaximumWeight",
+      "author": "dhirajs0",
+      "merged_at": "2026-12-07T18:40:53Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14014",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14004": {
+      "number": "14004",
+      "title": "pallet-revive: remove migration v1",
+      "author": "athei",
+      "merged_at": "2026-11-28T22:24:54Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14004",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14003": {
+      "number": "14003",
+      "title": "umbrella: remove test utility crates and generate-bags",
+      "author": "iulianbarbu",
+      "merged_at": "2026-11-27T17:27:16Z",
+      "labels": [
+        "I3-annoyance",
+        "T10-tests",
+        "R1-breaking_change"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14003",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13986": {
+      "number": "13986",
+      "title": "conviction-voting: clean up storage access",
+      "author": "skunert",
+      "merged_at": "2026-12-09T21:15:09Z",
+      "labels": [],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13986",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13985": {
+      "number": "13985",
+      "title": "fix(beefy): submit equivocation reports through the offchain transaction pool",
+      "author": "Klapeyron",
+      "merged_at": "2026-11-26T13:00:57Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13985",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13984": {
+      "number": "13984",
+      "title": "statement-store: add the set reconciliation messages to statement/staging",
+      "author": "AndreiEres",
+      "merged_at": "2026-12-09T20:10:39Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13984",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13975": {
+      "number": "13975",
+      "title": "build(deps): bump rsa from 0.9.5 to 0.9.10",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-12-14T16:46:23Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13975",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13971": {
+      "number": "13971",
+      "title": "bump: trie-db to 0.33, hash-db to 0.17 and criterion to 0.8",
+      "author": "michalkucharczyk",
+      "merged_at": "2026-11-30T00:12:18Z",
+      "labels": [
+        "T0-node",
+        "T14-system_parachains",
+        "R1-breaking_change"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13971",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13962": {
+      "number": "13962",
+      "title": "rpc-v2: `chainHead` use `RuntimeUpgraded` digest to determine if the runtime changed",
+      "author": "bkchr",
+      "merged_at": "2026-11-30T09:25:27Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13962",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13949": {
+      "number": "13949",
+      "title": "pallet-multisig: test reentrant cancel_as_multi during execution",
+      "author": "novami",
+      "merged_at": "2026-11-23T17:39:49Z",
+      "labels": [
+        "T1-FRAME",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13949",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13945": {
+      "number": "13945",
+      "title": "`sc-chain-spec`: return error instead of panicking on non-JSON presets",
+      "author": "runcomet",
+      "merged_at": "2026-12-03T02:14:20Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13945",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13942": {
+      "number": "13942",
+      "title": "staging-xcm: correct versioned encoded-length bounds",
+      "author": "xlc",
+      "merged_at": "2026-11-23T14:14:53Z",
+      "labels": [
+        "T6-XCM"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13942",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13941": {
+      "number": "13941",
+      "title": "pallet-asset-conversion: keep the sender account alive during a swap",
+      "author": "muharem",
+      "merged_at": "2026-12-06T17:24:01Z",
+      "labels": [],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13941",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13940": {
+      "number": "13940",
+      "title": "pallet-psm: credit the caller before debiting on mint and redeem",
+      "author": "muharem",
+      "merged_at": "2026-12-07T14:47:44Z",
+      "labels": [],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13940",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13938": {
+      "number": "13938",
+      "title": "[JAM] sp-additional-data: add the crate",
+      "author": "iulianbarbu",
+      "merged_at": "2026-12-02T23:27:19Z",
+      "labels": [
+        "T0-node",
+        "T5-host_functions",
+        "T17-primitives"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13938",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13936": {
+      "number": "13936",
+      "title": "sp-state-machine: roll back transaction index operations together with storage",
+      "author": "michalkucharczyk",
+      "merged_at": "2026-11-27T12:57:40Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13936",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13935": {
+      "number": "13935",
+      "title": "frame-support: Allow `cfg`-exclusive pallets to share an index",
+      "author": "bkchr",
+      "merged_at": "2026-11-23T15:06:19Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13935",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13934": {
+      "number": "13934",
+      "title": "cmd-bot: run zepter as part of `/cmd fmt`",
+      "author": "bkontur",
+      "merged_at": "2026-11-23T16:20:25Z",
+      "labels": [
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13934",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13932": {
+      "number": "13932",
+      "title": "Approval distribution: reject empty assignment bitfields",
+      "author": "xlc",
+      "merged_at": "2026-11-23T18:33:47Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13932",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13929": {
+      "number": "13929",
+      "title": "chainHead RPC: clean up only successfully registered subscriptions",
+      "author": "xlc",
+      "merged_at": "2026-12-01T14:33:46Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13929",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13924": {
+      "number": "13924",
+      "title": "statement-store: rename the v2 DHT path to the DHT path",
+      "author": "AndreiEres",
+      "merged_at": "2026-11-23T18:07:28Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13924",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13923": {
+      "number": "13923",
+      "title": "statement-store: move the v2 DHT path to statement/3",
+      "author": "AndreiEres",
+      "merged_at": "2026-11-23T13:03:11Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13923",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13922": {
+      "number": "13922",
+      "title": "Fix musl build of PVF workers and make test-syscalls required",
+      "author": "bkontur",
+      "merged_at": "2026-11-20T10:39:32Z",
+      "labels": [
+        "T0-node",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13922",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13921": {
+      "number": "13921",
+      "title": "fatxpool: make revalidation resubmit linear instead of quadratic",
+      "author": "dharjeezy",
+      "merged_at": "2026-12-02T22:34:53Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13921",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13920": {
+      "number": "13920",
+      "title": "Snowbridge: V1 inbound queue fee-fronting liveness tests",
+      "author": "alistair-singh",
+      "merged_at": "2026-12-03T16:10:55Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T10-tests",
+        "T15-bridges",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13920",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13913": {
+      "number": "13913",
+      "title": "bump zombienet to latest.",
+      "author": "pepoviola",
+      "merged_at": "2026-11-19T09:29:58Z",
+      "labels": [
+        "T10-tests",
+        "T18-zombienet_tests",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13913",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13911": {
+      "number": "13911",
+      "title": "Bump WAH spec_version to 1_025_006",
+      "author": "sigurpol",
+      "merged_at": "2026-11-18T21:59:20Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13911",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13908": {
+      "number": "13908",
+      "title": "Improve flaky ZN test",
+      "author": "kianenigma",
+      "merged_at": "2026-11-18T22:34:59Z",
+      "labels": [
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13908",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13907": {
+      "number": "13907",
+      "title": "spec-msg: emit Provides and synthesize Requires in PVF",
+      "author": "yrong",
+      "merged_at": "2026-12-01T14:33:46Z",
+      "labels": [
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13907",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13906": {
+      "number": "13906",
+      "title": "spec-msg: Implement inclusion-tier match on relay chain",
+      "author": "yrong",
+      "merged_at": "2026-12-07T11:42:43Z",
+      "labels": [
+        "T8-polkadot",
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13906",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13905": {
+      "number": "13905",
+      "title": "cmd-bot: Some hardenings",
+      "author": "bkchr",
+      "merged_at": "2026-11-19T22:07:42Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13905",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13904": {
+      "number": "13904",
+      "title": "statement-store: reject statements without topics",
+      "author": "AndreiEres",
+      "merged_at": "2026-11-19T13:58:05Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13904",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13902": {
+      "number": "13902",
+      "title": "introduce the pallet unpaid-transact for polkadot",
+      "author": "gui1117",
+      "merged_at": "2026-12-02T23:04:09Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13902",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13897": {
+      "number": "13897",
+      "title": "statement-store: warn when the v2 DHT path runs on the libp2p backend",
+      "author": "playX18",
+      "merged_at": "2026-11-19T13:09:40Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13897",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13896": {
+      "number": "13896",
+      "title": "statement-store: release a reserved DHT peer before disconnect",
+      "author": "playX18",
+      "merged_at": "2026-11-24T12:37:26Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13896",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13895": {
+      "number": "13895",
+      "title": "pallet-psm: make the issuance check advisory",
+      "author": "rockbmb",
+      "merged_at": "2026-11-18T17:12:34Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13895",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13893": {
+      "number": "13893",
+      "title": "Bump WAH spec_version to 1_025_005",
+      "author": "EgorPopelyaev",
+      "merged_at": "2026-11-17T19:05:28Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13893",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13890": {
+      "number": "13890",
+      "title": "Asset Hub Westend: teleport WND to and from Bulletin Westend",
+      "author": "sigurpol",
+      "merged_at": "2026-11-18T11:21:58Z",
+      "labels": [
+        "T14-system_parachains"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13890",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13882": {
+      "number": "13882",
+      "title": "Improve Cumulus full node warp sync test",
+      "author": "bkchr",
+      "merged_at": "2026-11-17T17:26:43Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T18-zombienet_tests"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13882",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13880": {
+      "number": "13880",
+      "title": "Registrar: retry refused reports",
+      "author": "cirko33",
+      "merged_at": "2026-12-11T13:52:42Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13880",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13879": {
+      "number": "13879",
+      "title": "statement-store: keep the recovery replay when the filter changes during major sync",
+      "author": "AndreiEres",
+      "merged_at": "2026-11-19T14:52:33Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13879",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13877": {
+      "number": "13877",
+      "title": "transaction-storage-proof: read only the selected transaction",
+      "author": "dr333ws",
+      "merged_at": "2026-12-07T10:47:56Z",
+      "labels": [
+        "T0-node",
+        "A5-run-CI"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13877",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13873": {
+      "number": "13873",
+      "title": "Westend system chains: derive KickThreshold from the largest collator set",
+      "author": "sigurpol",
+      "merged_at": "2026-11-17T17:50:25Z",
+      "labels": [
+        "T2-pallets",
+        "T14-system_parachains"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13873",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13868": {
+      "number": "13868",
+      "title": "statement-store: restore the retention tracks at startup and check the size limit on a retrack",
+      "author": "AndreiEres",
+      "merged_at": "2026-11-24T14:13:54Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13868",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13867": {
+      "number": "13867",
+      "title": "statement-store: drop peers that left the network from the DHT index",
+      "author": "AndreiEres",
+      "merged_at": "2026-11-18T16:12:19Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13867",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13866": {
+      "number": "13866",
+      "title": "Asset Hub Westend: validators collate on Bulletin Westend",
+      "author": "sigurpol",
+      "merged_at": "2026-11-17T08:52:03Z",
+      "labels": [
+        "T14-system_parachains"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13866",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13865": {
+      "number": "13865",
+      "title": "statement-store: keep light peers out of the DHT index on identify",
+      "author": "AndreiEres",
+      "merged_at": "2026-11-18T09:19:11Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13865",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13863": {
+      "number": "13863",
+      "title": "statement-store: disconnect a peer that reads statements too slowly",
+      "author": "playX18",
+      "merged_at": "2026-11-25T11:45:18Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13863",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13860": {
+      "number": "13860",
+      "title": "Remove sp-std from election-provider-multi-block and election-provider-support",
+      "author": "novami",
+      "merged_at": "2026-11-19T15:21:36Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13860",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13856": {
+      "number": "13856",
+      "title": "Remove pallet::getter usage from pallet-derivatives",
+      "author": "novami",
+      "merged_at": "2026-12-02T23:58:42Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13856",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13852": {
+      "number": "13852",
+      "title": "pallet-oracle: remove sp-std and make the median provider macro self-contained",
+      "author": "novami",
+      "merged_at": "2026-11-17T22:35:34Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13852",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13851": {
+      "number": "13851",
+      "title": "accumulate-and-forward: make send_native benchmark measure a successful forward",
+      "author": "cirko33",
+      "merged_at": "2026-12-01T18:04:13Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13851",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13850": {
+      "number": "13850",
+      "title": "Remove sp-std from asset-rewards, meta-tx and derivatives",
+      "author": "novami",
+      "merged_at": "2026-11-30T18:39:40Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13850",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13849": {
+      "number": "13849",
+      "title": "Remove pallet::getter usage from pallet-node-authorization",
+      "author": "novami",
+      "merged_at": "2026-11-30T17:38:27Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13849",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13847": {
+      "number": "13847",
+      "title": "Send XCM fees to the DAP staging account on AHW and staking-async parachain",
+      "author": "sigurpol",
+      "merged_at": "2026-11-17T13:49:20Z",
+      "labels": [
+        "T10-tests",
+        "T14-system_parachains"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13847",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13843": {
+      "number": "13843",
+      "title": "statement-store: hold a statement while no routing target can receive it",
+      "author": "AndreiEres",
+      "merged_at": "2026-11-16T14:24:45Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13843",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13841": {
+      "number": "13841",
+      "title": "fix(client-db): prevent sync from getting stuck after restart",
+      "author": "blakebyrnes",
+      "merged_at": "2026-12-12T01:12:57Z",
+      "labels": [
+        "T0-node",
+        "A4-backport-stable2603"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13841",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13840": {
+      "number": "13840",
+      "title": "Use `OnChainContext` for `check_inherents`",
+      "author": "bkchr",
+      "merged_at": "2026-11-22T23:54:51Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13840",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13839": {
+      "number": "13839",
+      "title": "Add native burn to system precompile",
+      "author": "smiasojed",
+      "merged_at": "2026-12-08T21:23:52Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13839",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13836": {
+      "number": "13836",
+      "title": "[pallet-revive] Charge the eth revert event explicitly instead of a benchmark-only deposit",
+      "author": "athei",
+      "merged_at": "2026-12-01T22:18:09Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13836",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13828": {
+      "number": "13828",
+      "title": "statement-store: send a statement that has no routing target on a detour",
+      "author": "AndreiEres",
+      "merged_at": "2026-11-15T13:25:46Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13828",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13826": {
+      "number": "13826",
+      "title": "statement-store: replace an unreachable routing peer with the next peer of its bucket",
+      "author": "AndreiEres",
+      "merged_at": "2026-11-13T09:54:55Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13826",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13824": {
+      "number": "13824",
+      "title": "statement-store: rerun expiry sweep while a backlog remains",
+      "author": "playX18",
+      "merged_at": "2026-11-17T04:52:35Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13824",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13819": {
+      "number": "13819",
+      "title": "sc-rpc-spec-v2: stop archive storage tasks on disconnect",
+      "author": "xlc",
+      "merged_at": "2026-11-17T21:33:44Z",
+      "labels": [
+        "T3-RPC_API"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13819",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13812": {
+      "number": "13812",
+      "title": "statement-store: keep blocking store calls off the async runtime",
+      "author": "AndreiEres",
+      "merged_at": "2026-11-12T15:53:10Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13812",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13807": {
+      "number": "13807",
+      "title": "Registrar: relayed para requests",
+      "author": "cirko33",
+      "merged_at": "2026-12-10T23:41:06Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13807",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13804": {
+      "number": "13804",
+      "title": "fix: fork-tree, do not overflow the stack on deep trees",
+      "author": "gab8i",
+      "merged_at": "2026-11-25T08:39:42Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13804",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13803": {
+      "number": "13803",
+      "title": "build(deps): bump hashbrown from 0.15.3 to 0.17.1",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-12-03T14:16:04Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13803",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13799": {
+      "number": "13799",
+      "title": "[CI/CD] Add Dockerfile that will be used for the polkadot arm builds",
+      "author": "EgorPopelyaev",
+      "merged_at": "2026-11-11T09:28:53Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13799",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13798": {
+      "number": "13798",
+      "title": "Fix deprecated `UnboundedReceiver::try_next`",
+      "author": "dmitry-markin",
+      "merged_at": "2026-11-11T00:37:04Z",
+      "labels": [
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13798",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13793": {
+      "number": "13793",
+      "title": "eth-rpc: bump subxt to 0.51 so signed v4 extrinsics can be decoded",
+      "author": "marian-radu",
+      "merged_at": "2026-11-11T00:01:23Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13793",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13783": {
+      "number": "13783",
+      "title": "cumulus: judge unincluded blocks by their executing runtime",
+      "author": "mchristou",
+      "merged_at": "2026-11-24T20:43:50Z",
+      "labels": [
+        "T9-cumulus",
+        "T20-low-latency"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13783",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13776": {
+      "number": "13776",
+      "title": "statement-store: a changed affinity filter syncs only the newly matched statements",
+      "author": "AndreiEres",
+      "merged_at": "2026-11-11T11:30:45Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13776",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13770": {
+      "number": "13770",
+      "title": "Staking: make slashing reward a function of report's delay",
+      "author": "kianenigma",
+      "merged_at": "2026-11-26T16:24:49Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13770",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13767": {
+      "number": "13767",
+      "title": "cumulus-collator: drop extra UMP separators when building signal tail",
+      "author": "yrong",
+      "merged_at": "2026-11-23T09:39:33Z",
+      "labels": [
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13767",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13759": {
+      "number": "13759",
+      "title": "spec-msg: align primitives with design v0.6",
+      "author": "yrong",
+      "merged_at": "2026-11-18T09:37:13Z",
+      "labels": [
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13759",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13753": {
+      "number": "13753",
+      "title": "backport label check: must be inclusive of all more recent releases",
+      "author": "kianenigma",
+      "merged_at": "2026-11-16T16:32:57Z",
+      "labels": [
+        "T10-tests",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13753",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13752": {
+      "number": "13752",
+      "title": "FRAME: reject duplicate view-function blocks and pallet indices",
+      "author": "shawntabrizi",
+      "merged_at": "2026-11-13T22:18:55Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13752",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13751": {
+      "number": "13751",
+      "title": " preflight: count scheduled and manual runs as changed",
+      "author": "sigurpol",
+      "merged_at": "2026-11-06T14:15:19Z",
+      "labels": [
+        "T10-tests",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13751",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13750": {
+      "number": "13750",
+      "title": "FRAME: preserve constants from multiple extra_constants blocks",
+      "author": "shawntabrizi",
+      "merged_at": "2026-11-06T18:06:31Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13750",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13746": {
+      "number": "13746",
+      "title": "check-runtime-migration: cache snapshots from master only",
+      "author": "athei",
+      "merged_at": "2026-11-06T13:22:43Z",
+      "labels": [
+        "T10-tests",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13746",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13734": {
+      "number": "13734",
+      "title": "pallet-validator-collators: store MaxCollators as CollatorDraw",
+      "author": "sigurpol",
+      "merged_at": "2026-11-06T08:44:20Z",
+      "labels": [
+        "T2-pallets",
+        "A4-backport-stable2609"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13734",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13733": {
+      "number": "13733",
+      "title": "pallet-balances: Do not store empty reserves in state",
+      "author": "bkchr",
+      "merged_at": "2026-11-06T15:52:11Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13733",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13732": {
+      "number": "13732",
+      "title": "ci: fix review-trigger",
+      "author": "alvicsam",
+      "merged_at": "2026-11-05T11:45:48Z",
+      "labels": [
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13732",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13727": {
+      "number": "13727",
+      "title": "`pallet-broker`: clean up, document, and test `swap_leases`",
+      "author": "runcomet",
+      "merged_at": "2026-12-02T16:44:44Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13727",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13717": {
+      "number": "13717",
+      "title": "Improve unnamed reserves ",
+      "author": "kianenigma",
+      "merged_at": "2026-11-18T16:22:44Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13717",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13716": {
+      "number": "13716",
+      "title": "pallet-xcm: hold trapped assets in a dedicated trap account",
+      "author": "acatangiu",
+      "merged_at": "2026-12-11T23:36:16Z",
+      "labels": [
+        "T6-XCM"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13716",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13711": {
+      "number": "13711",
+      "title": "Small tweaks to westend runtimes ",
+      "author": "kianenigma",
+      "merged_at": "2026-11-04T18:48:31Z",
+      "labels": [],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13711",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13710": {
+      "number": "13710",
+      "title": "pallet-validator-collators: configurable default for MaxCollators",
+      "author": "sigurpol",
+      "merged_at": "2026-11-04T14:01:25Z",
+      "labels": [
+        "T2-pallets",
+        "A4-backport-stable2609"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13710",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13706": {
+      "number": "13706",
+      "title": "bump asset-hub-westend runtime version",
+      "author": "alexggh",
+      "merged_at": "2026-11-03T19:13:46Z",
+      "labels": [
+        "T4-runtime_API"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13706",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13705": {
+      "number": "13705",
+      "title": "statement-store: metrics for the v2 DHT rollout",
+      "author": "playX18",
+      "merged_at": "2026-11-06T12:35:30Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13705",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13703": {
+      "number": "13703",
+      "title": "[pallet-revive] Record no storage deposit for writes under Root",
+      "author": "mokita-j",
+      "merged_at": "2026-12-10T13:02:15Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13703",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13700": {
+      "number": "13700",
+      "title": "ci: follow-up to #13611",
+      "author": "alvicsam",
+      "merged_at": "2026-11-03T20:14:59Z",
+      "labels": [
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13700",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13693": {
+      "number": "13693",
+      "title": "fix(sc-consensus-babe): keep the seal on headers used for equivocation reports",
+      "author": "Klapeyron",
+      "merged_at": "2026-12-08T09:26:04Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13693",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13688": {
+      "number": "13688",
+      "title": "pallet-revive: fix receipt capture docs",
+      "author": "athei",
+      "merged_at": "2026-11-10T06:21:36Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T7-smart_contracts",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13688",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13683": {
+      "number": "13683",
+      "title": "ci: exclude failing PBA YouTube playlist from link checks",
+      "author": "rossbulat",
+      "merged_at": "2026-11-22T22:31:15Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T11-documentation"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13683",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13677": {
+      "number": "13677",
+      "title": "network/light: Process execution proof requests in parallel, queue QoS",
+      "author": "dmitry-markin",
+      "merged_at": "2026-11-10T10:26:31Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13677",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13676": {
+      "number": "13676",
+      "title": "Derive `MaxEncodedLen` for `StatementAllowance`",
+      "author": "georgepisaltu",
+      "merged_at": "2026-11-02T20:50:21Z",
+      "labels": [
+        "A1-insubstantial",
+        "I5-enhancement"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13676",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13666": {
+      "number": "13666",
+      "title": "sc-tracing: keep events without the filtered field when the filter is empty",
+      "author": "agustinustheo",
+      "merged_at": "2026-11-02T13:10:59Z",
+      "labels": [
+        "T0-node",
+        "T3-RPC_API"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13666",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13665": {
+      "number": "13665",
+      "title": "omni-node: use the parachain tracing executor in `--dev` mode",
+      "author": "agustinustheo",
+      "merged_at": "2026-11-02T14:38:30Z",
+      "labels": [
+        "T0-node",
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13665",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13661": {
+      "number": "13661",
+      "title": "fungible(s): Check deposit against capped amount in best-effort `release`",
+      "author": "bkchr",
+      "merged_at": "2026-11-10T18:45:48Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13661",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13659": {
+      "number": "13659",
+      "title": "client: Check extrinsics root when not executing a block",
+      "author": "bkchr",
+      "merged_at": "2026-11-02T11:25:31Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13659",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13656": {
+      "number": "13656",
+      "title": "AHMv2 HRMP Part 3 : impl migration hooks",
+      "author": "gui1117",
+      "merged_at": "2026-11-19T16:15:20Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13656",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13630": {
+      "number": "13630",
+      "title": "Remove dead links that fail the link checker",
+      "author": "athei",
+      "merged_at": "2026-10-29T11:25:50Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T11-documentation",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13630",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13623": {
+      "number": "13623",
+      "title": " [Release|CI/CD] prdoc: make the changelog topic field usable by contributors",
+      "author": "EgorPopelyaev",
+      "merged_at": "2026-10-29T12:13:55Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13623",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13618": {
+      "number": "13618",
+      "title": "[pallet-revive] Count topic bytes in per-event byte charges",
+      "author": "athei",
+      "merged_at": "2026-11-13T07:24:42Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13618",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13611": {
+      "number": "13611",
+      "title": "Fix CI change filtering at the producer",
+      "author": "rossbulat",
+      "merged_at": "2026-11-02T11:57:51Z",
+      "labels": [],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13611",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13609": {
+      "number": "13609",
+      "title": "Remove dead code",
+      "author": "skunert",
+      "merged_at": "2026-10-28T17:57:54Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13609",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13608": {
+      "number": "13608",
+      "title": "network/litep2p: replay identified peers to a new event stream",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-11-09T14:52:48Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13608",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13602": {
+      "number": "13602",
+      "title": "fixup! [HRMP] Extend InboundMessageId for horizontal messages (#12876)",
+      "author": "alexggh",
+      "merged_at": "2026-10-29T16:03:24Z",
+      "labels": [
+        "T14-system_parachains"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13602",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13585": {
+      "number": "13585",
+      "title": "Remove the stale pallet-people and pallet-dummy-dim crates",
+      "author": "Kanasjnr",
+      "merged_at": "2026-11-09T09:03:29Z",
+      "labels": [
+        "T1-FRAME",
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13585",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13571": {
+      "number": "13571",
+      "title": "Add Helixstreet bootnodes for Polkadot, Kusama, Asset Hub Polkadot, and People Polkadot",
+      "author": "helixstreet",
+      "merged_at": "2026-11-18T19:45:31Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13571",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13568": {
+      "number": "13568",
+      "title": "build(deps): bump wasmtime from 36.0.14 to 36.0.19",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-11-09T15:49:00Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13568",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13563": {
+      "number": "13563",
+      "title": "statement-store: keep the no-DHT mark only while the peer's substream is open",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-10-30T19:54:58Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13563",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13558": {
+      "number": "13558",
+      "title": "zombienet: download only the binaries a test family spawns",
+      "author": "AndreiEres",
+      "merged_at": "2026-10-23T13:19:09Z",
+      "labels": [
+        "T10-tests",
+        "A5-run-CI",
+        "T18-zombienet_tests",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13558",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13557": {
+      "number": "13557",
+      "title": "ci-unified: update base image",
+      "author": "alvicsam",
+      "merged_at": "2026-10-23T09:45:27Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13557",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13552": {
+      "number": "13552",
+      "title": "xcm-executor: pay for the end-of-message refund and stop buying back refunds",
+      "author": "0xRVE",
+      "merged_at": "2026-12-11T21:43:27Z",
+      "labels": [
+        "T6-XCM",
+        "A5-run-CI"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13552",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13550": {
+      "number": "13550",
+      "title": "Remove unused `node-template` artifacts and release tooling",
+      "author": "skunert",
+      "merged_at": "2026-10-26T17:21:36Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13550",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13548": {
+      "number": "13548",
+      "title": "AHMv2 HRMP: part2: impl async provider",
+      "author": "gui1117",
+      "merged_at": "2026-11-09T17:44:08Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13548",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13547": {
+      "number": "13547",
+      "title": "AHMv2 HRMP: part1: make polkadot hrmp support asynchronous deposit provider",
+      "author": "gui1117",
+      "merged_at": "2026-10-30T18:46:46Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13547",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13539": {
+      "number": "13539",
+      "title": "Zombienet: Reduce flakyness of AD full-mesh test",
+      "author": "skunert",
+      "merged_at": "2026-10-22T15:15:34Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13539",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13536": {
+      "number": "13536",
+      "title": "staking-async: check inactivity per service in chill_inactive",
+      "author": "kianenigma",
+      "merged_at": "2026-11-03T22:43:00Z",
+      "labels": [
+        "T2-pallets",
+        "A4-backport-stable2609"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13536",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13532": {
+      "number": "13532",
+      "title": "Remove deprecated reclaim extension",
+      "author": "skunert",
+      "merged_at": "2026-10-22T11:53:12Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13532",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13528": {
+      "number": "13528",
+      "title": "Bump ark-vrf version to 0.6.1",
+      "author": "davxy",
+      "merged_at": "2026-10-24T09:44:13Z",
+      "labels": [
+        "A1-insubstantial",
+        "T17-primitives"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13528",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13527": {
+      "number": "13527",
+      "title": "Staking: Chill stakers should not have a score",
+      "author": "kianenigma",
+      "merged_at": "2026-11-16T13:38:03Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13527",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13526": {
+      "number": "13526",
+      "title": "Make points originating from parachain consensus configurable",
+      "author": "kianenigma",
+      "merged_at": "2026-10-22T16:07:40Z",
+      "labels": [
+        "T2-pallets",
+        "T8-polkadot",
+        "R1-breaking_change"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13526",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13522": {
+      "number": "13522",
+      "title": "Remove accidentally reintroduced contracts  runtime",
+      "author": "skunert",
+      "merged_at": "2026-10-21T07:36:51Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13522",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13521": {
+      "number": "13521",
+      "title": "network-gossip: Don't refresh known messages during garbage collection",
+      "author": "lexnv",
+      "merged_at": "2026-10-21T18:42:57Z",
+      "labels": [
+        "A1-insubstantial",
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13521",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13520": {
+      "number": "13520",
+      "title": "Remove deprecated polkadot and omni-node CLI flags",
+      "author": "skunert",
+      "merged_at": "2026-10-21T18:49:34Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13520",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13514": {
+      "number": "13514",
+      "title": "parachains/disputes: remove the dead ValidatorSetCounts storage item",
+      "author": "Kanasjnr",
+      "merged_at": "2026-12-03T11:50:18Z",
+      "labels": [
+        "T1-FRAME",
+        "T2-pallets",
+        "T8-polkadot"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13514",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13504": {
+      "number": "13504",
+      "title": "statement-store: soak a mixed network of v2 DHT and DHT-off nodes",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-10-31T19:13:44Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T10-tests",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13504",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13501": {
+      "number": "13501",
+      "title": "pallet-revive: measure the contract's own account in host function benchmarks",
+      "author": "marian-radu",
+      "merged_at": "2026-11-04T13:00:02Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13501",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13498": {
+      "number": "13498",
+      "title": "statement-store: add a flag that turns the v2 DHT path on",
+      "author": "AndreiEres",
+      "merged_at": "2026-10-22T20:47:01Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13498",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13497": {
+      "number": "13497",
+      "title": "statement-store: serve peers without the v2 DHT path in a mixed network",
+      "author": "AndreiEres",
+      "merged_at": "2026-10-22T15:15:34Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13497",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13492": {
+      "number": "13492",
+      "title": "eth-rpc: add a CLI option to rate-limit the historical block sync",
+      "author": "marian-radu",
+      "merged_at": "2026-11-19T13:03:17Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13492",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13491": {
+      "number": "13491",
+      "title": "Remove `Printable` trait",
+      "author": "bkchr",
+      "merged_at": "2026-10-19T08:55:38Z",
+      "labels": [
+        "T17-primitives"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13491",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13490": {
+      "number": "13490",
+      "title": "Fix some deprecation warnings with Rust 1.99",
+      "author": "tdimitrov",
+      "merged_at": "2026-10-23T09:05:50Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13490",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13489": {
+      "number": "13489",
+      "title": "statement-store: v2 soak repeats outage and join at random",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-10-23T16:25:45Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T10-tests",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13489",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13488": {
+      "number": "13488",
+      "title": "statement-store: with the v2 DHT path on, steering alone edits the reserved set",
+      "author": "AndreiEres",
+      "merged_at": "2026-10-21T20:30:08Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13488",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13487": {
+      "number": "13487",
+      "title": "statement-store: keep up to K routing peers reserved on the v2 DHT path",
+      "author": "AndreiEres",
+      "merged_at": "2026-10-20T19:27:18Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13487",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13486": {
+      "number": "13486",
+      "title": "State sync: streams chunks direclty to database",
+      "author": "gab8i",
+      "merged_at": "2026-12-10T13:49:45Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13486",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13485": {
+      "number": "13485",
+      "title": "sc-rpc: Mark `state_getKeys` and `childstate_getKeys` as unsafe",
+      "author": "bkchr",
+      "merged_at": "2026-10-29T17:41:00Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13485",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13482": {
+      "number": "13482",
+      "title": "fatxpool: add transactions from retracted blocks to the mempool",
+      "author": "dharjeezy",
+      "merged_at": "2026-12-09T22:05:03Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13482",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13479": {
+      "number": "13479",
+      "title": "papi-tests: convert chain specs with export-chain-spec",
+      "author": "sigurpol",
+      "merged_at": "2026-10-14T11:11:47Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T10-tests",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13479",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13477": {
+      "number": "13477",
+      "title": "eth-rpc: send only new latest blocks to newHeads subscribers",
+      "author": "marian-radu",
+      "merged_at": "2026-10-17T06:59:52Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13477",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13475": {
+      "number": "13475",
+      "title": "[AHMv2] Abstracts away HRMP deposits into a Deposit Provider impl. Paves way for remote deposits later (on CT)",
+      "author": "Ank4n",
+      "merged_at": "2026-10-14T20:59:35Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13475",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13467": {
+      "number": "13467",
+      "title": "ci: migrate ci-unified to bookworm",
+      "author": "alvicsam",
+      "merged_at": "2026-10-13T14:07:42Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13467",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13466": {
+      "number": "13466",
+      "title": "xcm-builder: add TeleportAndBurnForwarderForAccountId32",
+      "author": "Stephenlawrence00",
+      "merged_at": "2026-12-04T11:19:57Z",
+      "labels": [
+        "T14-system_parachains"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13466",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13465": {
+      "number": "13465",
+      "title": "statement-store: keep a transient statement until its outboxes fetch it",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-10-20T16:04:38Z",
+      "labels": [
+        "T0-node",
+        "I2-bug"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13465",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13464": {
+      "number": "13464",
+      "title": "Era points for blocks validators author on system chains",
+      "author": "sigurpol",
+      "merged_at": "2026-11-02T22:42:20Z",
+      "labels": [
+        "T2-pallets",
+        "A4-backport-stable2609"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13464",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13462": {
+      "number": "13462",
+      "title": "pallet-proxy: refund unused weight of the proxied call",
+      "author": "apastushenka",
+      "merged_at": "2026-10-19T08:09:58Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13462",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13458": {
+      "number": "13458",
+      "title": "statement-store: split the v2 inbound statement slots by peer role",
+      "author": "AndreiEres",
+      "merged_at": "2026-10-22T15:35:51Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13458",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13456": {
+      "number": "13456",
+      "title": "statement-store: deliver statements to light peers on the v2 DHT path",
+      "author": "AndreiEres",
+      "merged_at": "2026-10-17T05:33:30Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13456",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13453": {
+      "number": "13453",
+      "title": "[JAM] Upstream AURA Authorizer",
+      "author": "ggwpez",
+      "merged_at": "2026-11-25T14:57:05Z",
+      "labels": [
+        "T17-primitives"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13453",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13452": {
+      "number": "13452",
+      "title": "sp-io: Stop passing state version to storage root host functions",
+      "author": "bkchr",
+      "merged_at": "2026-10-14T20:56:30Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13452",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13450": {
+      "number": "13450",
+      "title": "statement-store soak: fit the 6 h namespace token, accept a partial mesh",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-10-11T22:13:34Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13450",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13448": {
+      "number": "13448",
+      "title": "Bump revive differential tests",
+      "author": "0xOmarA",
+      "merged_at": "2026-10-12T13:47:56Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T7-smart_contracts",
+        "T10-tests",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13448",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13445": {
+      "number": "13445",
+      "title": "network: Use manual Kademlia routing table update",
+      "author": "dmitry-markin",
+      "merged_at": "2026-11-12T06:04:47Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13445",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13439": {
+      "number": "13439",
+      "title": "sp-api: write back `transaction_depth` after `execute_in_transaction`",
+      "author": "llblab",
+      "merged_at": "2026-10-08T10:24:53Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13439",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13436": {
+      "number": "13436",
+      "title": "statement-store: benchmark routing targets and retention affinity of the v2 topology",
+      "author": "AndreiEres",
+      "merged_at": "2026-10-15T23:20:43Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13436",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13432": {
+      "number": "13432",
+      "title": "pallet session: small deduplication",
+      "author": "serban300",
+      "merged_at": "2026-10-08T09:31:50Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13432",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13429": {
+      "number": "13429",
+      "title": "Switch eth-rpc image to the actual version of the base-bin",
+      "author": "EgorPopelyaev",
+      "merged_at": "2026-10-08T08:09:22Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13429",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13422": {
+      "number": "13422",
+      "title": "statement-store: v2 soak step, node joining shifts the replica layout",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-10-08T09:34:31Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T10-tests"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13422",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13420": {
+      "number": "13420",
+      "title": "pallet-validator-collators: random draw of validator collators under a cap",
+      "author": "sigurpol",
+      "merged_at": "2026-10-09T15:06:44Z",
+      "labels": [
+        "T2-pallets",
+        "T9-cumulus",
+        "T14-system_parachains",
+        "A4-backport-stable2609"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13420",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13417": {
+      "number": "13417",
+      "title": "[CI] Unify the two get_s3_url_base implementations",
+      "author": "BDevParity",
+      "merged_at": "2026-10-07T10:26:47Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13417",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13416": {
+      "number": "13416",
+      "title": "[CI] Upstream release build-script fixes from release-automation",
+      "author": "BDevParity",
+      "merged_at": "2026-10-06T15:54:02Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13416",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13411": {
+      "number": "13411",
+      "title": "[XCMP/HRMP] fix `last_processed_block` update",
+      "author": "serban300",
+      "merged_at": "2026-10-07T12:06:52Z",
+      "labels": [
+        "T6-XCM",
+        "T9-cumulus",
+        "A4-backport-stable2609"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13411",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13410": {
+      "number": "13410",
+      "title": "sp-keystore: MemoryKeystore signs only with a secret URI that derives the queried key",
+      "author": "abdulwaarith0",
+      "merged_at": "2026-10-13T21:24:36Z",
+      "labels": [],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13410",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13409": {
+      "number": "13409",
+      "title": "pallet-multi-asset-bounties: net parent refunds after child payouts",
+      "author": "xlc",
+      "merged_at": "2026-10-06T08:23:55Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13409",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13408": {
+      "number": "13408",
+      "title": "pallet-bridge-parachains: preserve re-imported parachain heads",
+      "author": "xlc",
+      "merged_at": "2026-10-05T10:26:54Z",
+      "labels": [
+        "T15-bridges"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13408",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13406": {
+      "number": "13406",
+      "title": "pallet-child-bounties: allow forced cleanup after parent deactivation",
+      "author": "xlc",
+      "merged_at": "2026-11-26T12:00:11Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13406",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13401": {
+      "number": "13401",
+      "title": "[CI] Resolve the RPM signing GPG wrapper path from $GITHUB_WORKSPACE",
+      "author": "BDevParity",
+      "merged_at": "2026-10-06T07:46:47Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13401",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13399": {
+      "number": "13399",
+      "title": "Cleanup: Remove unused INDEXED_BODY attribute",
+      "author": "skunert",
+      "merged_at": "2026-10-07T10:44:50Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13399",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13398": {
+      "number": "13398",
+      "title": "Bump litep2p to 0.16.0",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-10-06T17:44:09Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13398",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13395": {
+      "number": "13395",
+      "title": "pallet-revive: drop cfg-gated host functions from the upload import allowlist",
+      "author": "Nathy-bajo",
+      "merged_at": "2026-10-26T04:08:55Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13395",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13391": {
+      "number": "13391",
+      "title": "cumulus: wire resubmission of segments per core",
+      "author": "iulianbarbu",
+      "merged_at": "2026-11-13T10:27:02Z",
+      "labels": [
+        "T0-node",
+        "T20-low-latency"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13391",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13385": {
+      "number": "13385",
+      "title": "backing: reject out-of-bounds core indices",
+      "author": "xlc",
+      "merged_at": "2026-10-05T22:16:39Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13385",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13383": {
+      "number": "13383",
+      "title": "cumulus: add resubmittable-segment hydration API",
+      "author": "iulianbarbu",
+      "merged_at": "2026-10-23T10:12:23Z",
+      "labels": [
+        "T0-node",
+        "T20-low-latency"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13383",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13378": {
+      "number": "13378",
+      "title": "statement-store: v2 soak step, a replica goes offline and returns",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-10-06T19:43:17Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T10-tests"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13378",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13376": {
+      "number": "13376",
+      "title": "statement-store: measure delivery latency between nodes in the zombienet benchmark",
+      "author": "AndreiEres",
+      "merged_at": "2026-10-05T16:31:45Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13376",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13371": {
+      "number": "13371",
+      "title": "statement-store: restore the full-store fixture and report percentiles in the benchmarks",
+      "author": "AndreiEres",
+      "merged_at": "2026-10-05T17:23:26Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13371",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13370": {
+      "number": "13370",
+      "title": "statement-store: time only the measured operation in the store benchmarks",
+      "author": "AndreiEres",
+      "merged_at": "2026-10-02T13:51:44Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13370",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13369": {
+      "number": "13369",
+      "title": "statement-store: drop benchmarks of store methods that no node calls",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-30T19:01:59Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13369",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13365": {
+      "number": "13365",
+      "title": "frame-system: apply call filter to AuthorizeCall origin",
+      "author": "dhirajs0",
+      "merged_at": "2026-11-26T17:35:23Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13365",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13359": {
+      "number": "13359",
+      "title": "Implement handling on-demand coretime revenue",
+      "author": "fizyk20",
+      "merged_at": "2026-11-10T12:06:11Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13359",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13358": {
+      "number": "13358",
+      "title": "grandpa: don't gossip commits that don't advance finality",
+      "author": "lrubasze",
+      "merged_at": "2026-10-01T21:08:51Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13358",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13355": {
+      "number": "13355",
+      "title": "cumulus: compute resubmittable segment in the parent search",
+      "author": "iulianbarbu",
+      "merged_at": "2026-10-13T13:05:15Z",
+      "labels": [
+        "T0-node",
+        "T20-low-latency"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13355",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13354": {
+      "number": "13354",
+      "title": "statement-store: drop a peer's affinity filter when its substream closes",
+      "author": "AndreiEres",
+      "merged_at": "2026-10-05T15:19:19Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13354",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13353": {
+      "number": "13353",
+      "title": "statement gossip: remove unused code left by the v2 DHT work",
+      "author": "AndreiEres",
+      "merged_at": "2026-10-02T07:18:35Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13353",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13349": {
+      "number": "13349",
+      "title": "Remove the construct_runtime! where clause",
+      "author": "Kanasjnr",
+      "merged_at": "2026-10-17T03:06:40Z",
+      "labels": [
+        "T13-deprecation"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13349",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13348": {
+      "number": "13348",
+      "title": "Remove deprecated BlockLength constructors",
+      "author": "Kanasjnr",
+      "merged_at": "2026-10-16T00:11:52Z",
+      "labels": [
+        "T13-deprecation"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13348",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13347": {
+      "number": "13347",
+      "title": "grandpa: skip decoding commits peers would reject",
+      "author": "lrubasze",
+      "merged_at": "2026-09-30T09:59:09Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13347",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13342": {
+      "number": "13342",
+      "title": "pallet-revive: split the call and instantiate benchmarks by value transfer",
+      "author": "marian-radu",
+      "merged_at": "2026-11-03T14:50:33Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13342",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13334": {
+      "number": "13334",
+      "title": "[asset-hub-westend] XCM fee benchmarks on the swap trader",
+      "author": "0xRVE",
+      "merged_at": "2026-12-10T20:12:14Z",
+      "labels": [
+        "T6-XCM",
+        "A5-run-CI"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13334",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13333": {
+      "number": "13333",
+      "title": "Remove unused ChildBountyCount storage item from pallet-child-bounties",
+      "author": "Kanasjnr",
+      "merged_at": "2026-10-20T12:39:26Z",
+      "labels": [
+        "T2-pallets",
+        "T13-deprecation"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13333",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13332": {
+      "number": "13332",
+      "title": "Validators as system chain collators: AH announces the era's set to itself and PC",
+      "author": "sigurpol",
+      "merged_at": "2026-10-05T16:42:39Z",
+      "labels": [
+        "T2-pallets",
+        "A4-backport-stable2609"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13332",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13317": {
+      "number": "13317",
+      "title": "statement-store: migrate the database one version step at a time",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-28T12:35:12Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13317",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13316": {
+      "number": "13316",
+      "title": "Remove obsolete bridges zombienet test image publishing",
+      "author": "bkontur",
+      "merged_at": "2026-09-25T14:53:50Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T15-bridges"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13316",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13315": {
+      "number": "13315",
+      "title": "sp-io: Move relay-chain host functions to dedicated `relay_chain.rs`",
+      "author": "bkchr",
+      "merged_at": "2026-09-28T20:52:23Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T17-primitives"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13315",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13312": {
+      "number": "13312",
+      "title": "cumulus: submit V2/V3 collations as segments",
+      "author": "iulianbarbu",
+      "merged_at": "2026-09-29T11:23:17Z",
+      "labels": [
+        "T0-node",
+        "T20-low-latency"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13312",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13311": {
+      "number": "13311",
+      "title": "pallet-broker: fix double counting of re-pooled regions",
+      "author": "Szegoo",
+      "merged_at": "2026-09-28T11:04:30Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13311",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13302": {
+      "number": "13302",
+      "title": "chain-spec-builder: manage the boot nodes of a chain spec",
+      "author": "eduardspa",
+      "merged_at": "2026-09-25T15:50:42Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13302",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13300": {
+      "number": "13300",
+      "title": "pallet-revive: Expose the PVM code upload check",
+      "author": "dimartiro",
+      "merged_at": "2026-10-19T07:37:28Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13300",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13298": {
+      "number": "13298",
+      "title": "statement gossip: hold initial sync to the peer's statement rate limit",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-30T08:03:49Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13298",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13297": {
+      "number": "13297",
+      "title": "add INTERWEB polkadot boot node",
+      "author": "dcolley",
+      "merged_at": "2026-09-28T19:45:38Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13297",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13288": {
+      "number": "13288",
+      "title": "statement-store: add v2 DHT connection and retention metrics",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-09-28T11:13:26Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13288",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13286": {
+      "number": "13286",
+      "title": "pallet-broker: do not consume unsettled timeslices in claim_revenue",
+      "author": "seadanda",
+      "merged_at": "2026-10-30T09:53:10Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13286",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13278": {
+      "number": "13278",
+      "title": "statement-store: size limits for the DHT-affinity and transient statements",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-28T17:10:08Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13278",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13275": {
+      "number": "13275",
+      "title": "[CI/CD] Adjust time to fix cron job",
+      "author": "EgorPopelyaev",
+      "merged_at": "2026-09-21T13:51:31Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13275",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13274": {
+      "number": "13274",
+      "title": "statement gossip: score a resent banned statement against the sender",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-22T09:02:26Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13274",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13272": {
+      "number": "13272",
+      "title": "statement-store: recover V2 gossip after major sync",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-09-28T09:43:34Z",
+      "labels": [
+        "T0-node",
+        "T10-tests"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13272",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13271": {
+      "number": "13271",
+      "title": "staking-async: remove obsolete TODO comment about StakingLedger",
+      "author": "Captain1653",
+      "merged_at": "2026-10-27T11:16:45Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13271",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13269": {
+      "number": "13269",
+      "title": "elections-phragmen: saturate the prime-vote multiplier",
+      "author": "sigurpol",
+      "merged_at": "2026-09-23T14:55:26Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13269",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13268": {
+      "number": "13268",
+      "title": "staking-async runtimes: fix treasury payout XCM location and waive its delivery fees",
+      "author": "sigurpol",
+      "merged_at": "2026-09-21T12:16:17Z",
+      "labels": [
+        "T10-tests"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13268",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13265": {
+      "number": "13265",
+      "title": "election-provider-support: fix MaxEncodedLen undercount in generated solution types",
+      "author": "sigurpol",
+      "merged_at": "2026-09-21T09:46:14Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13265",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13262": {
+      "number": "13262",
+      "title": "pallet-revive: make execution_tracing_works independent of resolc codegen, bump CI resolc to 1.4.0",
+      "author": "athei",
+      "merged_at": "2026-09-19T02:26:44Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T7-smart_contracts",
+        "T10-tests",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13262",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13261": {
+      "number": "13261",
+      "title": "Bump PolkaVM from 0.35 to 0.36",
+      "author": "athei",
+      "merged_at": "2026-09-19T02:34:23Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13261",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13259": {
+      "number": "13259",
+      "title": "`pallet-collective`: include the voting threshold in the proposal hash",
+      "author": "dhirajs0",
+      "merged_at": "2026-11-12T13:31:35Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13259",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13257": {
+      "number": "13257",
+      "title": "`pallet-whitelist`: document that unwhitelisting pauses a live deferral not remove it, pin it with a test.",
+      "author": "dhirajs0",
+      "merged_at": "2026-09-18T12:40:23Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13257",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13251": {
+      "number": "13251",
+      "title": "docs: share repository guidance across coding harnesses",
+      "author": "athei",
+      "merged_at": "2026-09-18T04:29:14Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T11-documentation",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13251",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13250": {
+      "number": "13250",
+      "title": "revive: document contributor and compatibility rules",
+      "author": "athei",
+      "merged_at": "2026-09-18T04:25:34Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T7-smart_contracts",
+        "T11-documentation",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13250",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13248": {
+      "number": "13248",
+      "title": "statement-store: refresh DHT affinity after peer eviction",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-09-20T09:35:47Z",
+      "labels": [
+        "T0-node",
+        "T10-tests"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13248",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13240": {
+      "number": "13240",
+      "title": "statement-store: read affinity topics from a file",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-21T13:01:12Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13240",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13234": {
+      "number": "13234",
+      "title": "cumulus: add support for signed scheduling info",
+      "author": "iulianbarbu",
+      "merged_at": "2026-09-22T15:45:38Z",
+      "labels": [
+        "T0-node",
+        "T9-cumulus",
+        "T20-low-latency"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13234",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13218": {
+      "number": "13218",
+      "title": "statement-store: v2 DHT soak zombienet test",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-09-28T16:55:09Z",
+      "labels": [
+        "T10-tests"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13218",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13216": {
+      "number": "13216",
+      "title": "statement-store: persist transient statements and sweep them once propagated",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-16T15:31:12Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13216",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13208": {
+      "number": "13208",
+      "title": "(RWF)`pallet-asset-rewards`: fix post-expiry underflow and persist pool on harvest",
+      "author": "jessechejieh",
+      "merged_at": "2026-11-25T19:18:37Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13208",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13204": {
+      "number": "13204",
+      "title": "[pallet-revive] Exact pro rata storage deposit refunds",
+      "author": "Nathy-bajo",
+      "merged_at": "2026-11-03T06:41:05Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13204",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13203": {
+      "number": "13203",
+      "title": "[pallet-revive] Charge the EIP-2565 modexp cost when the modulus length is zero",
+      "author": "Nathy-bajo",
+      "merged_at": "2026-11-26T22:42:45Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13203",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13197": {
+      "number": "13197",
+      "title": "statement gossip: route the v2 propagation plan through the per-peer outbox",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-24T17:03:03Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13197",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13196": {
+      "number": "13196",
+      "title": "statement-store: rate-limit topic affinity updates per peer",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-14T17:49:07Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13196",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13191": {
+      "number": "13191",
+      "title": "sc-network: register `out_events` metrics on the litep2p backend",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-11T08:43:58Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13191",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13190": {
+      "number": "13190",
+      "title": "Update EVM Opcode Benchmarking and Weights",
+      "author": "0xOmarA",
+      "merged_at": "2026-11-10T11:21:05Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13190",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13184": {
+      "number": "13184",
+      "title": "bags-list: fix on_idle cursor skipping nodes on weight exhaustion",
+      "author": "Kanasjnr",
+      "merged_at": "2026-10-27T09:44:06Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13184",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13182": {
+      "number": "13182",
+      "title": "core-fellowship: avoid panic on undersized Params salary/period vectors",
+      "author": "Kanasjnr",
+      "merged_at": "2026-09-15T13:43:57Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13182",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13166": {
+      "number": "13166",
+      "title": "staking-async parachain and WAH genesis: fund DAP buffer as signed reward pot",
+      "author": "sigurpol",
+      "merged_at": "2026-09-10T15:22:54Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T10-tests"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13166",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13165": {
+      "number": "13165",
+      "title": "cumulus: use slot timer's slot to determine the scheduling parent",
+      "author": "iulianbarbu",
+      "merged_at": "2026-09-15T15:50:53Z",
+      "labels": [
+        "T0-node",
+        "T20-low-latency"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13165",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13163": {
+      "number": "13163",
+      "title": "cumulus: refactor slot based builder loop",
+      "author": "iulianbarbu",
+      "merged_at": "2026-09-11T11:15:01Z",
+      "labels": [
+        "T0-node",
+        "T20-low-latency"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13163",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13160": {
+      "number": "13160",
+      "title": "bridge-grandpa: detect forced changes after other consensus logs",
+      "author": "xlc",
+      "merged_at": "2026-09-10T15:39:15Z",
+      "labels": [
+        "T15-bridges"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13160",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13154": {
+      "number": "13154",
+      "title": "statement-store: replica fanout",
+      "author": "DenzelPenzel",
+      "merged_at": "2026-09-15T18:50:45Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13154",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13152": {
+      "number": "13152",
+      "title": "approval-distribution: expand knowledge past duplicate candidates",
+      "author": "xlc",
+      "merged_at": "2026-09-25T22:05:10Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13152",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13137": {
+      "number": "13137",
+      "title": "asset-hub-westend: Remove PSM reset migration",
+      "author": "Szegoo",
+      "merged_at": "2026-09-14T12:43:32Z",
+      "labels": [
+        "T14-system_parachains"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13137",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13124": {
+      "number": "13124",
+      "title": "statement-store: local mixed-version soak zombienet test",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-21T12:08:30Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T10-tests"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13124",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13122": {
+      "number": "13122",
+      "title": "Snowbridge: Ethereum Glamsterdam Upgrade Support",
+      "author": "yrong",
+      "merged_at": "2026-10-17T01:56:18Z",
+      "labels": [
+        "T15-bridges"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13122",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13113": {
+      "number": "13113",
+      "title": "Registrar: Force Register",
+      "author": "cirko33",
+      "merged_at": "2026-10-29T20:59:39Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13113",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13112": {
+      "number": "13112",
+      "title": "Registrar: Schedule Code Upgrade",
+      "author": "cirko33",
+      "merged_at": "2026-11-13T20:56:58Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13112",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13109": {
+      "number": "13109",
+      "title": "Bump the ci_dependencies group across 1 directory with 21 updates",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-09-07T12:52:38Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13109",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13105": {
+      "number": "13105",
+      "title": "try state check for mmr pallet",
+      "author": "dharjeezy",
+      "merged_at": "2026-11-23T10:11:16Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13105",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13097": {
+      "number": "13097",
+      "title": "litep2p/req-resp: fix inbound request serve time reporting",
+      "author": "lrubasze",
+      "merged_at": "2026-09-16T08:19:11Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13097",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13096": {
+      "number": "13096",
+      "title": "Registrar: Set Current Head",
+      "author": "cirko33",
+      "merged_at": "2026-11-06T11:58:00Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13096",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13095": {
+      "number": "13095",
+      "title": "WebRTC doc",
+      "author": "dmitry-markin",
+      "merged_at": "2026-09-09T14:23:11Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T11-documentation"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13095",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13091": {
+      "number": "13091",
+      "title": "Registrar: Deregister",
+      "author": "cirko33",
+      "merged_at": "2026-10-20T16:30:51Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13091",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13084": {
+      "number": "13084",
+      "title": "Registrar: Scaffolding",
+      "author": "cirko33",
+      "merged_at": "2026-09-23T08:26:27Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13084",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13060": {
+      "number": "13060",
+      "title": "Registrar: lock and unlock",
+      "author": "cirko33",
+      "merged_at": "2026-09-15T20:59:58Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13060",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13058": {
+      "number": "13058",
+      "title": "statement gossip: schedule initial sync only after affinity filter arrived",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-15T13:37:55Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13058",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13050": {
+      "number": "13050",
+      "title": "statement-store: drop explicit-affine statements once affinity lapses",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-10T22:27:41Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13050",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13049": {
+      "number": "13049",
+      "title": "statement-store: Source the bloom false-positive rate and seed from CLI",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-09T23:01:15Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13049",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13047": {
+      "number": "13047",
+      "title": "fix(sync): do not ban peers that do not have the requested blocks",
+      "author": "dimartiro",
+      "merged_at": "2026-11-25T10:31:08Z",
+      "labels": [
+        "T0-node",
+        "I2-bug"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13047",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13046": {
+      "number": "13046",
+      "title": "ci: update ai review action",
+      "author": "alvicsam",
+      "merged_at": "2026-09-01T14:46:44Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13046",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13042": {
+      "number": "13042",
+      "title": "keyring: fix stale bandersnatch static public keys",
+      "author": "davxy",
+      "merged_at": "2026-09-09T18:02:30Z",
+      "labels": [
+        "A1-insubstantial"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13042",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13040": {
+      "number": "13040",
+      "title": "`pallet-broker`: make storage changes made on revenue claim atomic on transfer",
+      "author": "rockbmb",
+      "merged_at": "2026-09-02T13:10:05Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13040",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13039": {
+      "number": "13039",
+      "title": "[pallet-revive] Enforce the storage deposit limit before recording the charge",
+      "author": "athei",
+      "merged_at": "2026-09-13T21:30:25Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13039",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13032": {
+      "number": "13032",
+      "title": "Migrate `pallet-election-provider-multi-block` from the deprecated `ValidateUnsigned` trait to `#[pallet::authorize]`",
+      "author": "RomarQ",
+      "merged_at": "2026-09-16T19:27:44Z",
+      "labels": [
+        "T1-FRAME",
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13032",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13031": {
+      "number": "13031",
+      "title": "`frame-support`: fix `CountedStorageMap` and `CountedStorageNMap` counter drift",
+      "author": "PSYKYODAI",
+      "merged_at": "2026-09-02T22:18:09Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13031",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13024": {
+      "number": "13024",
+      "title": "feat: check configured address identity against the node key",
+      "author": "gab8i",
+      "merged_at": "2026-09-25T11:16:05Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13024",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13019": {
+      "number": "13019",
+      "title": "CI: Improve zombienet stability",
+      "author": "skunert",
+      "merged_at": "2026-09-09T10:16:00Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13019",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13016": {
+      "number": "13016",
+      "title": "Aggregate the genesis vesting lock across an account's schedules",
+      "author": "rockbmb",
+      "merged_at": "2026-09-05T01:06:12Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13016",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13013": {
+      "number": "13013",
+      "title": "pallet-revive: separate slot warmth from storage access pricing",
+      "author": "marian-radu",
+      "merged_at": "2026-09-17T10:32:23Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13013",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13002": {
+      "number": "13002",
+      "title": "Fix ETH RPC Log Filtering Logic",
+      "author": "0xOmarA",
+      "merged_at": "2026-10-26T08:02:02Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13002",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "13001": {
+      "number": "13001",
+      "title": "[RWF] A batch of fixes for issues 12903->12916 reported through the Runtime Whitebox Fuzzer",
+      "author": "acatangiu",
+      "merged_at": "2026-09-09T17:51:00Z",
+      "labels": [
+        "T0-node",
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13001",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12991": {
+      "number": "12991",
+      "title": "statement-store: bound inbound statement batch size",
+      "author": "AndreiEres",
+      "merged_at": "2026-08-30T05:41:29Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12991",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12990": {
+      "number": "12990",
+      "title": "Remove deprecated BuildModuleGenesisStorage",
+      "author": "Kanasjnr",
+      "merged_at": "2026-09-01T10:20:51Z",
+      "labels": [
+        "T13-deprecation"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12990",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12983": {
+      "number": "12983",
+      "title": "sp-statement-store: reject non-contributory X25519 keys",
+      "author": "xlc",
+      "merged_at": "2026-09-01T16:53:45Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12983",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12979": {
+      "number": "12979",
+      "title": "network: Move the connected peers metric to the sync component",
+      "author": "dimartiro",
+      "merged_at": "2026-09-14T19:17:23Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12979",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12925": {
+      "number": "12925",
+      "title": "ci: compare bench weights against base repo master, not fork master",
+      "author": "rosarp",
+      "merged_at": "2026-09-08T12:08:39Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T12-benchmarks"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12925",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12900": {
+      "number": "12900",
+      "title": "[pallet_balances] Remove `FreezeIdentifier` and `MaxFreezes` in favour of `RuntimeFreezeReason`",
+      "author": "Stephenlawrence00",
+      "merged_at": "2026-09-18T13:27:46Z",
+      "labels": [
+        "I4-refactor",
+        "T2-pallets",
+        "D2-substantial",
+        "R1-breaking_change"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12900",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12876": {
+      "number": "12876",
+      "title": "[HRMP] Extend InboundMessageId for horizontal messages",
+      "author": "serban300",
+      "merged_at": "2026-09-14T07:47:23Z",
+      "labels": [
+        "T6-XCM",
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12876",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12853": {
+      "number": "12853",
+      "title": "fix(rpc): release capacity after registration failure",
+      "author": "JasonColapietro",
+      "merged_at": "2026-09-04T09:04:26Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12853",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12845": {
+      "number": "12845",
+      "title": "fatxpool: hold the transaction pool as a trait object instead of a wrapper",
+      "author": "dharjeezy",
+      "merged_at": "2026-09-17T20:49:54Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12845",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12809": {
+      "number": "12809",
+      "title": "docs/spec-msg: Bootnode discovery for parachains on JAM",
+      "author": "lexnv",
+      "merged_at": "2026-11-16T10:15:46Z",
+      "labels": [
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12809",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12806": {
+      "number": "12806",
+      "title": "[pallet-revive] Report precompile code in prestate tracer",
+      "author": "0xRVE",
+      "merged_at": "2026-10-05T08:26:28Z",
+      "labels": [
+        "T7-smart_contracts",
+        "A5-run-CI"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12806",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12797": {
+      "number": "12797",
+      "title": "rpc-server: set TCP_NODELAY on JSON-RPC connections",
+      "author": "marian-radu",
+      "merged_at": "2026-09-10T21:25:48Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12797",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12753": {
+      "number": "12753",
+      "title": "frame: re-export hashing free functions via sp_io",
+      "author": "Kanasjnr",
+      "merged_at": "2026-09-18T22:21:41Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12753",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12748": {
+      "number": "12748",
+      "title": "Bump alloy-dyn-abi from 1.2.1 to 1.5.7",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-09-07T13:03:39Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12748",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12747": {
+      "number": "12747",
+      "title": "build(deps): bump tracing-subscriber from 0.3.19 to 0.3.20",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-11-10T14:41:20Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12747",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12743": {
+      "number": "12743",
+      "title": "More v3 candidates zombienet-sdk tests",
+      "author": "mchristou",
+      "merged_at": "2026-09-16T14:56:55Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T10-tests",
+        "T20-low-latency"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12743",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12740": {
+      "number": "12740",
+      "title": "build(deps): bump keccak from 0.1.4 to 0.1.6",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-11-10T11:13:32Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12740",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12739": {
+      "number": "12739",
+      "title": "Bump git2 from 0.20.0 to 0.20.4",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-11-10T19:47:44Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12739",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12738": {
+      "number": "12738",
+      "title": "Bump quinn-proto from 0.11.14 to 0.11.17",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-09-09T10:35:35Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12738",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12725": {
+      "number": "12725",
+      "title": "Add interruptible executor & limit light client request processing time",
+      "author": "dmitry-markin",
+      "merged_at": "2026-10-14T08:19:38Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12725",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12694": {
+      "number": "12694",
+      "title": "fix(sc-network-gossip): deduplicate local message registration",
+      "author": "Kanasjnr",
+      "merged_at": "2026-10-12T09:44:05Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12694",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12689": {
+      "number": "12689",
+      "title": "`pallet-broker`: reject duplicate auto-renewal for a core",
+      "author": "runcomet",
+      "merged_at": "2026-10-26T15:03:35Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12689",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12676": {
+      "number": "12676",
+      "title": "spec-msg: add primitives",
+      "author": "yrong",
+      "merged_at": "2026-11-06T12:56:52Z",
+      "labels": [
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12676",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12638": {
+      "number": "12638",
+      "title": "[XCMP/HRMP] Retry some types of pages",
+      "author": "serban300",
+      "merged_at": "2026-09-15T09:01:02Z",
+      "labels": [
+        "T6-XCM",
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12638",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12632": {
+      "number": "12632",
+      "title": "try state check for i'm online pallet",
+      "author": "dharjeezy",
+      "merged_at": "2026-11-23T19:02:38Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12632",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12586": {
+      "number": "12586",
+      "title": "Remove deprecated build-spec CLI subcommand",
+      "author": "Kanasjnr",
+      "merged_at": "2026-10-13T12:12:27Z",
+      "labels": [
+        "T13-deprecation"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12586",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12581": {
+      "number": "12581",
+      "title": "[pallet-assets] balance-change callbacks",
+      "author": "0xRVE",
+      "merged_at": "2026-10-06T13:57:36Z",
+      "labels": [
+        "T7-smart_contracts",
+        "A5-run-CI"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12581",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12580": {
+      "number": "12580",
+      "title": "statement network: score peers by behaviour to steer disconnects",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-15T11:01:56Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12580",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12490": {
+      "number": "12490",
+      "title": "pallet-recovery: add do_try_state invariant checks",
+      "author": "rockbmb",
+      "merged_at": "2026-09-28T22:59:23Z",
+      "labels": [
+        "T2-pallets",
+        "T10-tests"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12490",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12489": {
+      "number": "12489",
+      "title": "Enable parachain AD on AH, PC and YAP",
+      "author": "sandreim",
+      "merged_at": "2026-10-28T19:39:04Z",
+      "labels": [
+        "T4-runtime_API",
+        "T10-tests"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12489",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12452": {
+      "number": "12452",
+      "title": "Permissionless Authorized Dispatch for `pallet-whitelist`",
+      "author": "PSYKYODAI",
+      "merged_at": "2026-10-23T16:00:57Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12452",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12422": {
+      "number": "12422",
+      "title": "try state hook for pallet grandpa",
+      "author": "dharjeezy",
+      "merged_at": "2026-09-29T14:50:44Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12422",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12419": {
+      "number": "12419",
+      "title": "try state hook for pallet core fellowship",
+      "author": "dharjeezy",
+      "merged_at": "2026-09-29T16:23:26Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12419",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12319": {
+      "number": "12319",
+      "title": "statement-store: land the gated v2 DHT-affinity path",
+      "author": "AndreiEres",
+      "merged_at": "2026-09-08T18:59:00Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12319",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12238": {
+      "number": "12238",
+      "title": "build(deps): bump tar from 0.4.40 to 0.4.46",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-11-10T16:40:14Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12238",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12229": {
+      "number": "12229",
+      "title": "[pallet-revive] EIP-7702 (continued)",
+      "author": "0xRVE",
+      "merged_at": "2026-09-07T21:33:30Z",
+      "labels": [
+        "T7-smart_contracts",
+        "A5-run-CI"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12229",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12154": {
+      "number": "12154",
+      "title": "Expand `pallet-psm`'s `do_try_state` with additional invariant checks + unit tests",
+      "author": "rockbmb",
+      "merged_at": "2026-09-23T02:48:05Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "T2-pallets",
+        "T10-tests"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12154",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12126": {
+      "number": "12126",
+      "title": "build(deps): bump openssl from 0.10.79 to 0.10.82",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-11-10T23:03:33Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12126",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12076": {
+      "number": "12076",
+      "title": "HOP Pool: Move Metadata into a KV Store",
+      "author": "antkve",
+      "merged_at": "2026-09-02T04:48:56Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12076",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12029": {
+      "number": "12029",
+      "title": "`bitswap_unstable_stream` implementation added",
+      "author": "michalkucharczyk",
+      "merged_at": "2026-10-27T12:28:27Z",
+      "labels": [
+        "T0-node"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12029",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12014": {
+      "number": "12014",
+      "title": "build(deps): bump rpassword from 7.2.0 to 7.5.0",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-11-10T21:31:32Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12014",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "12013": {
+      "number": "12013",
+      "title": "Bump wasmtime from 36.0.7 to 36.0.8",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-09-13T21:39:53Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/12013",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "11988": {
+      "number": "11988",
+      "title": "Fix two DoS vectors in sc-hop rate limiter",
+      "author": "antkve",
+      "merged_at": "2026-12-04T14:04:02Z",
+      "labels": [
+        "T3-RPC_API"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/11988",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "11837": {
+      "number": "11837",
+      "title": "[Release|CI/CD] Add publish delay on publish crates workflow",
+      "author": "BDevParity",
+      "merged_at": "2026-10-20T12:39:26Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/11837",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "11758": {
+      "number": "11758",
+      "title": "[frame-benchmarking] Refactor pallet benchmarking backend",
+      "author": "Stephenlawrence00",
+      "merged_at": "2026-09-18T17:49:32Z",
+      "labels": [
+        "T12-benchmarks"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/11758",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "11724": {
+      "number": "11724",
+      "title": "Kanas/module invalidity",
+      "author": "Kanasjnr",
+      "merged_at": "2026-10-12T11:21:23Z",
+      "labels": [
+        "I5-enhancement",
+        "T1-FRAME",
+        "T3-RPC_API",
+        "D2-substantial"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/11724",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "11524": {
+      "number": "11524",
+      "title": "[referenda] Add `slash_submission_deposit` extrinsic",
+      "author": "voliva",
+      "merged_at": "2026-11-06T19:47:25Z",
+      "labels": [
+        "T1-FRAME"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/11524",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "11413": {
+      "number": "11413",
+      "title": "Low latency v2 Design",
+      "author": "eskimor",
+      "merged_at": "2026-11-09T15:17:58Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required",
+        "T20-low-latency",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/11413",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "11080": {
+      "number": "11080",
+      "title": "fix(parachains): Ensure broker parachain reachability in coretime benchmarks",
+      "author": "Stephenlawrence00",
+      "merged_at": "2026-09-18T17:39:30Z",
+      "labels": [
+        "T12-benchmarks"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/11080",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "11079": {
+      "number": "11079",
+      "title": "[pallet-revive]: implement EIP-150 63/64 gas rule",
+      "author": "marian-radu",
+      "merged_at": "2026-11-16T19:27:54Z",
+      "labels": [
+        "T7-smart_contracts"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/11079",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "11019": {
+      "number": "11019",
+      "title": "sync-templates: fix remaining issues in workflow",
+      "author": "iulianbarbu",
+      "merged_at": "2026-11-27T13:08:24Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "R0-silent"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/11019",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "10215": {
+      "number": "10215",
+      "title": "PoV size reclaim fix",
+      "author": "michalkucharczyk",
+      "merged_at": "2026-12-02T10:20:44Z",
+      "labels": [
+        "T0-node",
+        "T9-cumulus"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/10215",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "7935": {
+      "number": "7935",
+      "title": "Bump hickory-proto from 0.24.1 to 0.24.4",
+      "author": "dependabot[bot]",
+      "merged_at": "2026-09-09T13:31:34Z",
+      "labels": [
+        "A1-insubstantial",
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/7935",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "7713": {
+      "number": "7713",
+      "title": "License scanner node.js upgrade",
+      "author": "mutantcornholio",
+      "merged_at": "2026-11-02T10:07:13Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/7713",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
+    },
+    "5841": {
+      "number": "5841",
+      "title": "sp-core ECDSA to k256-only + low-S signature normalization",
+      "author": "Gioyik",
+      "merged_at": "2026-09-01T06:28:14Z",
+      "labels": [
+        "T2-pallets"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/5841",
+      "branch": "stable2612",
+      "is_direct": false,
+      "from_master": true
     },
     "14055": {
       "number": "14055",
@@ -84171,7 +89400,7 @@
         "sdk_version": "stable2606-3-rc1",
         "sdk_branch": "stable2606",
         "source_branch": "stable2606",
-        "is_direct": true
+        "from_master": true
       }
     ],
     "13283": [
@@ -86842,7 +92071,7 @@
         "sdk_version": "stable2609-2",
         "sdk_branch": "stable2609",
         "source_branch": "stable2609",
-        "is_direct": true
+        "from_master": true
       }
     ],
     "13470": [
@@ -87090,7 +92319,7 @@
         "sdk_version": "stable2609-2",
         "sdk_branch": "stable2609",
         "source_branch": "stable2609",
-        "is_direct": true
+        "from_master": true
       }
     ],
     "13682": [
