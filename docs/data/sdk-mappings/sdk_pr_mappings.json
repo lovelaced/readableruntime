@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T08:28:45.922463Z",
+  "last_updated": "2026-12-18T08:06:33.607073Z",
   "runtime_sdk_versions": {
     "v1.4.0": {
       "sdk_version": "stable2409-4",
@@ -54814,6 +54814,88 @@
       "is_direct": false,
       "from_master": true
     },
+    "14336": {
+      "number": "14336",
+      "title": " pallet-revive: charge precompile input decoding for cloned and forwarded input",
+      "author": "xermicus",
+      "merged_at": "2026-12-18T01:19:31Z",
+      "labels": [
+        "T7-smart_contracts",
+        "A4-backport-stable2611",
+        "A4-backport-stable2612"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14336",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14365": {
+      "number": "14365",
+      "title": "[stable2612 Backport #14336]  pallet-revive: charge precompile input decoding for cloned and forwarded input",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-18T07:21:28Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14365",
+      "branch": "stable2612",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14336
+    },
+    "14360": {
+      "number": "14360",
+      "title": "[stable2612] Prepare the crates release stable2612",
+      "author": "ptech-polkadotsdk-release-writer[bot]",
+      "merged_at": "2026-12-17T21:57:18Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14360",
+      "branch": "stable2612",
+      "is_direct": true
+    },
+    "14307": {
+      "number": "14307",
+      "title": "Account for extrinsic length in CheckWeight",
+      "author": "franciscoaguirre",
+      "merged_at": "2026-12-17T18:17:28Z",
+      "labels": [
+        "T1-FRAME",
+        "A4-backport-stable2612"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14307",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14359": {
+      "number": "14359",
+      "title": "[stable2612 Backport #14307] Account for extrinsic length in CheckWeight",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-17T20:26:32Z",
+      "labels": [
+        "R0-no-crate-publish-required",
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14359",
+      "branch": "stable2612",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14307
+    },
+    "14351": {
+      "number": "14351",
+      "title": "[stable2612] Prepare the crates release stable2612",
+      "author": "ptech-polkadotsdk-release-writer[bot]",
+      "merged_at": "2026-12-17T10:01:38Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14351",
+      "branch": "stable2612",
+      "is_direct": true
+    },
     "14325": {
       "number": "14325",
       "title": "BABE: restore epoch changes when the inner import does not import the block",
@@ -93970,6 +94052,8 @@
     "14012": 11940,
     "13978": 13947,
     "13974": 13963,
+    "14365": 14336,
+    "14359": 14307,
     "12021": 12017,
     "10983": 10646,
     "10951": 10950,
@@ -96331,6 +96415,12 @@
     ],
     "11940": [
       14012
+    ],
+    "14336": [
+      14365
+    ],
+    "14307": [
+      14359
     ],
     "10950": [
       10951
