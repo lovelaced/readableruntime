@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T08:06:33.607073Z",
+  "last_updated": "2026-12-19T07:46:51.485003Z",
   "runtime_sdk_versions": {
     "v1.4.0": {
       "sdk_version": "stable2409-4",
@@ -54813,6 +54813,18 @@
       "branch": "stable2612",
       "is_direct": false,
       "from_master": true
+    },
+    "14366": {
+      "number": "14366",
+      "title": "[stable2612] Prepare the crates release stable2612",
+      "author": "ptech-polkadotsdk-release-writer[bot]",
+      "merged_at": "2026-12-18T08:18:43Z",
+      "labels": [
+        "R0-no-crate-publish-required"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14366",
+      "branch": "stable2612",
+      "is_direct": true
     },
     "14336": {
       "number": "14336",
