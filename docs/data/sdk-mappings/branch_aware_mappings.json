@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:48:41.714433Z",
+  "generated_at": "2026-12-22T08:48:32.166858Z",
   "methodology": "branch-aware-comprehensive",
   "runtime_mappings": {
     "v1.4.0": {
@@ -618,6 +618,21 @@
         "stable2611"
       ],
       "actual_pr_count": 0
+    },
+    "v2.8.0": {
+      "sdk_tag": "stable2612",
+      "sdk_branch": "stable2612",
+      "sdk_date": "2026-12-18T08:18:42Z",
+      "package_versions": {
+        "frame-support": "51.0.0",
+        "polkadot-primitives": "28.0.0",
+        "sp-runtime": "51.0.0"
+      },
+      "branch_pr_count": 487,
+      "included_branches": [
+        "stable2612"
+      ],
+      "actual_pr_count": 482
     }
   },
   "sdk_tags": {
@@ -645,6 +660,16 @@
       "commit": "382ab3504227c5ac7c3a935cfbd38edaa8b47183",
       "date": "2026-11-30T15:43:02Z",
       "branch": "stable4455",
+      "package_versions": {
+        "polkadot-primitives": "28.0.0",
+        "sp-runtime": "51.0.0",
+        "frame-support": "51.0.0"
+      }
+    },
+    "stable2612": {
+      "commit": "a0a6e984ba5698211e67ce7c4fd350f794737a83",
+      "date": "2026-12-18T08:18:42Z",
+      "branch": "stable2612",
       "package_versions": {
         "polkadot-primitives": "28.0.0",
         "sp-runtime": "51.0.0",
@@ -2991,16 +3016,6 @@
         "frame-support": "28.0.0"
       }
     },
-    "stable2612": {
-      "commit": "dbc1697a6c3764deaae15104902c174f4ed40ceb",
-      "date": "2026-12-20T21:42:36Z",
-      "branch": "stable2612",
-      "package_versions": {
-        "polkadot-primitives": "28.0.0",
-        "sp-runtime": "51.0.0",
-        "frame-support": "51.0.0"
-      }
-    },
     "stable4455": {
       "commit": "382ab3504227c5ac7c3a935cfbd38edaa8b47183",
       "date": "2026-11-30T15:43:02Z",
@@ -3050,12 +3065,13 @@
     },
     "stable2612": {
       "tags": [
+        "stable2612",
         "stable2612-rc3",
         "stable2612-rc2",
         "stable2612-rc1"
       ],
       "created_date": "2026-12-16T22:18:18Z",
-      "pr_count": 486
+      "pr_count": 487
     },
     "stable2611": {
       "tags": [
@@ -3390,7 +3406,7 @@
   "statistics": {
     "total_sdk_tags": 241,
     "total_branches": 21,
-    "total_prs_tracked": 4530,
-    "runtime_releases_mapped": 40
+    "total_prs_tracked": 4532,
+    "runtime_releases_mapped": 41
   }
 }
