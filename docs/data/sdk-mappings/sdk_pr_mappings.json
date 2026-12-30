@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T09:27:51.690225Z",
+  "last_updated": "2026-12-30T09:18:06.872159Z",
   "runtime_sdk_versions": {
     "v1.4.0": {
       "sdk_version": "stable2409-4",
@@ -54437,6 +54437,65 @@
       "is_direct": false,
       "from_master": true
     },
+    "13951": {
+      "number": "13951",
+      "title": "pallet-revive: document an implicit assumption explicitly",
+      "author": "xermicus",
+      "merged_at": "2026-12-19T10:29:12Z",
+      "labels": [
+        "T7-smart_contracts",
+        "R0-silent",
+        "A4-backport-stable2611",
+        "A4-backport-stable2612"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/13951",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14383": {
+      "number": "14383",
+      "title": "[stable2611 Backport #13951] pallet-revive: document an implicit assumption explicitly",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-29T14:47:02Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14383",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 13951
+    },
+    "14336": {
+      "number": "14336",
+      "title": " pallet-revive: charge precompile input decoding for cloned and forwarded input",
+      "author": "xermicus",
+      "merged_at": "2026-12-18T01:19:31Z",
+      "labels": [
+        "T7-smart_contracts",
+        "A4-backport-stable2611",
+        "A4-backport-stable2612"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14336",
+      "branch": "master",
+      "is_direct": false,
+      "from_master": true
+    },
+    "14364": {
+      "number": "14364",
+      "title": "[stable2611 Backport #14336]  pallet-revive: charge precompile input decoding for cloned and forwarded input",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-29T13:30:39Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14364",
+      "branch": "stable2611",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 14336
+    },
     "14280": {
       "number": "14280",
       "title": "[stable2611 Backport #14258] UMP: Store the size of the Pending queue",
@@ -54848,6 +54907,20 @@
       "is_backport": true,
       "original_pr": 14390
     },
+    "14384": {
+      "number": "14384",
+      "title": "[stable2612 Backport #13951] pallet-revive: document an implicit assumption explicitly",
+      "author": "paritytech-release-backport-bot[bot]",
+      "merged_at": "2026-12-29T14:28:44Z",
+      "labels": [
+        "A3-backport"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14384",
+      "branch": "stable2612",
+      "is_direct": true,
+      "is_backport": true,
+      "original_pr": 13951
+    },
     "14366": {
       "number": "14366",
       "title": "[stable2612] Prepare the crates release stable2612",
@@ -54859,21 +54932,6 @@
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14366",
       "branch": "stable2612",
       "is_direct": true
-    },
-    "14336": {
-      "number": "14336",
-      "title": " pallet-revive: charge precompile input decoding for cloned and forwarded input",
-      "author": "xermicus",
-      "merged_at": "2026-12-18T01:19:31Z",
-      "labels": [
-        "T7-smart_contracts",
-        "A4-backport-stable2611",
-        "A4-backport-stable2612"
-      ],
-      "url": "https://github.com/paritytech/polkadot-sdk/pull/14336",
-      "branch": "master",
-      "is_direct": false,
-      "from_master": true
     },
     "14365": {
       "number": "14365",
@@ -98422,6 +98480,8 @@
     "13093": 12877,
     "13083": 13037,
     "13055": 13045,
+    "14383": 13951,
+    "14364": 14336,
     "14280": 14258,
     "14271": 14265,
     "14251": 14244,
@@ -98441,6 +98501,7 @@
     "13978": 13947,
     "13974": 13963,
     "14392": 14390,
+    "14384": 13951,
     "14365": 14336,
     "14359": 14307,
     "12021": 12017,
@@ -100778,6 +100839,14 @@
     "12877": [
       13093
     ],
+    "13951": [
+      14383,
+      14384
+    ],
+    "14336": [
+      14364,
+      14365
+    ],
     "14244": [
       14251
     ],
@@ -100807,9 +100876,6 @@
     ],
     "14390": [
       14392
-    ],
-    "14336": [
-      14365
     ],
     "14307": [
       14359
